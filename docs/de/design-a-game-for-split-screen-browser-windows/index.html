@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spiel im schmalen Fenster: Feld, Punktestand und Pause sichtbar halten | PlayDrop Creator Journal</title>
+  <meta name="description" content="Beim geteilten Bildschirm entscheidet die Anordnung, nicht allein die Skalierung. Halten Sie Punktestand und Pause in einer festen Zeile über dem Raster und leiten Sie die Zellgröß">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/design-a-game-for-split-screen-browser-windows/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/design-a-game-for-split-screen-browser-windows/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Spiel im schmalen Fenster: Feld, Punktestand und Pause sichtbar halten</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Beim geteilten Bildschirm entscheidet die Anordnung, nicht allein die Skalierung. Halten Sie Punktestand und Pause in einer festen Zeile über dem Raster und leiten Sie die Zellgröße aus der Breite ab.</p>
+<figure class="media"><img src="064-design-a-game-for-split-screen-browser-windows.png" loading="lazy" alt="Ein Browsermodell zeigt dasselbe Raster mit Punktestand zwei in einer breiten und einer schmalen Ansicht."><figcaption>Das Browsermodell zeigt dasselbe Raster mit Punktestand zwei bei zwei verschiedenen Breiten.</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Ein Raster 6×6 mit Zellen von höchstens 56 Pixeln, Punktezähler, Pause-Button und ein Punkt pro Klick. Getestet wird in einem breiten Fenster (etwa 960 Pixel) und bei 360 Pixel Breite.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Öffnen Sie beide Breiten nebeneinander und prüfen Sie, dass jede Zelle reagiert.</li><li>Setzen Sie Punktestand und Pause oberhalb des Rasters. Bei 360 Pixel darf nichts seitlich scrollen.</li><li>Klicken Sie in jeder Breite zehn Zellen, pausieren Sie und setzen Sie fort.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>In beiden Breiten stehen zehn Punkte, in der Pause bringen Klicks nichts, danach geht es weiter. Verschwindet die Pause, rücken Sie sie nach oben. Gehen Klicks daneben, vergleichen Sie angezeigte und berechnete Zellgröße.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Probieren Sie ein 8×8-Raster bei 360 Pixel. Mit 8 Pixel Rand je Seite und 2 Pixel Abstand wäre die Zelle rechnerisch nur rund 41 Pixel breit. Legen Sie vorab eine Mindestgröße fest, etwa 44 Pixel, und lassen Sie bei Unterschreitung das Raster scrollen, nie die Steuerung.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/design-a-game-for-split-screen-browser-windows">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/design-a-game-for-split-screen-browser-windows.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

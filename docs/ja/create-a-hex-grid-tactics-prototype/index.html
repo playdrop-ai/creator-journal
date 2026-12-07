@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>同じ行動力でどこまで行ける？ 草地とぬかるみの移動コスト | PlayDrop Creator Journal</title>
+  <meta name="description" content="地形ごとにコストが違うと、同じ目的地にも手数の違う道ができます。5点の移動力で届くマスを強調表示し、選んだ道の消費が正しく引かれるかを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/create-a-hex-grid-tactics-prototype/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/create-a-hex-grid-tactics-prototype/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>同じ行動力でどこまで行ける？ 草地とぬかるみの移動コスト</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">地形ごとにコストが違うと、同じ目的地にも手数の違う道ができます。5点の移動力で届くマスを強調表示し、選んだ道の消費が正しく引かれるかを確かめます。</p>
+<figure class="media"><video controls playsinline preload="none" src="095-create-a-hex-grid-tactics-prototype.mp4"></video><figcaption>ブラウザでの操作例</figcaption></figure>
+<h2>用意するもの</h2>
+<p>7×7の六角形の盤面に、移動力5のユニット1体、草地とぬかるみのマスを置きます。草地のコストは1、ぬかるみは2で、各マスに表示します。目的地へは、ぬかるみ2マスと草地1マスを通る道と、草地4マスの道の2本を作ります。</p>
+<h2>試す手順</h2>
+<ol><li>移動力5で届くマスを強調表示し、目的地が含まれ、さらに遠い1マスが含まれないことを確かめる。</li><li>ぬかるみ2マスを通る道で目的地をタップし、残りの移動力を読む。</li><li>同じ目的地へ、草地4マスの道で行き、残りの移動力を読む。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>ぬかるみの道は2+2+1で5を消費して残り0、草地の道は4を消費して残り1になれば合格です。ぬかるみが1と数えられているなら、表示とコスト表が一致しているかを確認します。届かないマスに入れるなら、その移動を拒否します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>ぬかるみのコストを3に変えて、強調表示を見直します。2倍と3倍では、届く範囲と手数の選択肢がどう変わるかを比べます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/create-a-hex-grid-tactics-prototype">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/create-a-hex-grid-tactics-prototype.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

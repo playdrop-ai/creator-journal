@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repeated letters in a word-deduction game: score greens first | PlayDrop Creator Journal</title>
+  <meta name="description" content="Two circles in the guess and one in the answer: only one can be marked. Score exact matches first, then spend the remaining letter count on yellows.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/design-a-daily-word-deduction-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/design-a-daily-word-deduction-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Repeated letters in a word-deduction game: score greens first</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Two circles in the guess and one in the answer: only one can be marked. Score exact matches first, then spend the remaining letter count on yellows.</p>
+<figure class="media"><img src="025-design-a-daily-word-deduction-game.png" loading="lazy" alt="Original symbol deduction game with two circles in the first guess. The first is yellow and the second is gray because only one circle was available."><figcaption>The illustrated symbols use the same duplicate-count rule as letters.</figcaption></figure>
+<h2>What to build</h2>
+<p>Force the secret word to CLOUD (add it to a ten-word daily list for testing). Six guesses; tiles are green, yellow or gray. Score in two passes: greens first, then yellow only while an unused copy of the letter remains.</p>
+<h2>Run the test</h2>
+<ol><li>Guess FLOOR and expect gray, green, green, gray, gray.</li><li>Guess ROBOT and expect gray, yellow, gray, gray, gray.</li><li>Change the secret to ABODE and guess ROOMS.</li></ol>
+<h2>What a pass looks like</h2>
+<p>FLOOR&#x27;s second O is gray because CLOUD has one O and the green on position three claimed it. ROBOT&#x27;s first O takes that copy as yellow, so its second O is gray. ROOMS against ABODE gives gray, gray, green, gray, gray. If position two turns yellow, yellows are scored before greens; if ROBOT&#x27;s second O is yellow, the count is not reduced.</p>
+<h2>Try one change</h2>
+<p>Set the secret to FLOOR and guess ROBOT. With two Os available, expect yellow, yellow, gray, green, gray: one O is green and the other yellow.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/design-a-daily-word-deduction-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/design-a-daily-word-deduction-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

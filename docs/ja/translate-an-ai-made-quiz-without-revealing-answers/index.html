@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI製クイズを翻訳しても答えが漏れないようにする：識別子で判定し、二言語で解く | PlayDrop Creator Journal</title>
+  <meta name="description" content="翻訳するとヒントが答えそのものになったり、逆に何も絞れなくなったりします。正解を位置や表示文ではなく識別子で持ち、両言語で全問を解き直します。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/translate-an-ai-made-quiz-without-revealing-answers/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/translate-an-ai-made-quiz-without-revealing-answers/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>AI製クイズを翻訳しても答えが漏れないようにする：識別子で判定し、二言語で解く</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">翻訳するとヒントが答えそのものになったり、逆に何も絞れなくなったりします。正解を位置や表示文ではなく識別子で持ち、両言語で全問を解き直します。</p>
+<figure class="media"><img src="082-translate-an-ai-made-quiz-without-revealing-answers.png" loading="lazy" alt="考え方を示す図: AI製クイズを翻訳しても答えが漏れないようにする：識別子で判定し、二言語で解く"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>オリジナルの島に関する8問を作り、各問に4つの答えボタンを付けます。正解は問題番号ごとの識別子（例：q03はisland_coral）で保存します。日本語と英語の切り替えを付け、ヒント文は両言語で書きます。表示幅は360ピクセルで確認します。</p>
+<h2>試す手順</h2>
+<ol><li>各問で選択肢の並びを3回入れ替えて、正解の判定が変わらないことを確かめる。</li><li>言語を切り替え、360ピクセル幅で最も長い選択肢が切れないかを見る。</li><li>両言語で8問すべてに正解を選び、ヒントが正解の選択肢の文字列をそのまま含んでいないかを読む。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>並びを変えても同じ識別子で採点され、切れる選択肢がなく、両言語で8問に正解できれば合格です。切れるなら、ボタンを2行に折り返します。翻訳したヒントが正解の文字列を含むなら、性質を表す言い方に書き直します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>「名前が5文字」のように文字数に頼るヒントを1問足して、両言語で絞り込みが変わるかを確かめます。変わるなら、文字数に依存しない手がかりに差し替えます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/translate-an-ai-made-quiz-without-revealing-answers">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/translate-an-ai-made-quiz-without-revealing-answers.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

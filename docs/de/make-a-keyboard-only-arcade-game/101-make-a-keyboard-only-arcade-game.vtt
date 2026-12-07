@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.700 --> 00:00:02.481
+Wir arbeiten an PlayDrop.
+
+00:00:02.481 --> 00:00:07.609
+Heute prüfen wir die Bedienung einer Arcade-Übung ganz mit der Tastatur.
+
+00:00:07.609 --> 00:00:11.455
+Zuerst setze ich den Browserfokus auf die Spielfläche.
+
+00:00:11.455 --> 00:00:17.011
+Innerhalb des Spiels zeigt der weiße Rahmen, welcher Eintrag gerade aktiv ist.
+
+00:00:20.700 --> 00:00:24.387
+Ich starte mit Pfeil nach unten und wechsle nach links.
+
+00:00:24.387 --> 00:00:27.940
+Der Edelstein markiert den ersten erfolgreichen Fang.
+
+00:00:27.940 --> 00:00:30.219
+Danach drücke ich Pfeil nach oben.
+
+00:00:30.219 --> 00:00:34.643
+Das Spiel hält an und der sichtbare Rahmen springt ins Pausenmenü.
+
+00:00:43.700 --> 00:00:51.136
+Im Pausezustand drücke ich rechts, um den Rahmen zum Neustart zu bewegen, und dann links, um zurückzukehren.
+
+00:00:51.136 --> 00:00:57.539
+Ich schaue, ob der Rahmen sichtbar bleibt und nur zwischen den verfügbaren Einträgen wandert.
+
+00:00:57.539 --> 00:01:00.638
+Pfeil nach oben bringt mich wieder ins Spiel.
+
+00:01:06.700 --> 00:01:11.244
+Für den Neustart-Test spiele ich absichtlich auf eine Niederlage.
+
+00:01:11.244 --> 00:01:13.971
+Die Bomben nehmen jeweils ein Herz weg.
+
+00:01:13.971 --> 00:01:17.886
+Sobald kein Herz mehr übrig ist, erscheint der Neustart.
+
+00:01:17.886 --> 00:01:22.431
+Achte auf den weißen Rahmen, bevor wir wieder eine Taste drücken.
+
+00:01:30.700 --> 00:01:33.346
+Pfeil nach unten aktiviert den Neustart.
+
+00:01:33.346 --> 00:01:38.572
+Die Herzen stehen wieder bereit und das Schiff ist zurück auf der Ausgangsbahn.
+
+00:01:38.572 --> 00:01:45.914
+Für dein eigenes Spiel lohnt es sich, den sichtbaren Fokus vom Start bis zum allerletzten Schritt zu verfolgen.
+
+00:01:52.700 --> 00:01:55.396
+Teste bei deiner Fassung alle Zustände.
+
+00:01:55.396 --> 00:02:00.095
+Fokussiere das Spiel, starte eine Runde, pausiere und spiele weiter.
+
+00:02:00.095 --> 00:02:03.620
+Verliere einmal bewusst, um den Neustart zu prüfen.
+
+00:02:03.620 --> 00:02:07.629
+Die schriftliche Anleitung findest du in der Beschreibung.

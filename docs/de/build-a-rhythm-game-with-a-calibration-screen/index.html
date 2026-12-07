@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rhythmusspiel: Eingabeversatz mit acht Taps schätzen | PlayDrop Creator Journal</title>
+  <meta name="description" content="Der Median ist robuster als der Durchschnitt, weil ein einzelner Ausreißer ihn kaum verschiebt. Vergleichen Sie dieselbe Notenfolge mit und ohne Versatz.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/build-a-rhythm-game-with-a-calibration-screen/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/build-a-rhythm-game-with-a-calibration-screen/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Rhythmusspiel: Eingabeversatz mit acht Taps schätzen</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Der Median ist robuster als der Durchschnitt, weil ein einzelner Ausreißer ihn kaum verschiebt. Vergleichen Sie dieselbe Notenfolge mit und ohne Versatz.</p>
+<figure class="media"><img src="017-build-a-rhythm-game-with-a-calibration-screen.png" loading="lazy" alt="Zwei Zeitlinien mit acht Taktmarken. Im zweiten Beispiel rücken die Tap-Markierungen nach Anwendung des Versatzes näher an die Takte."><figcaption>Schematisches Beispiel</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Ein Klick mit 100 BPM (0,6 Sekunden Abstand), ein pulsierender Kreis, ein Tap-Button. Bewertung: Perfect bis 50 ms, Good bis 120 ms, sonst Miss. Taps mehr als 300 ms neben einem Schlag werden ignoriert.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Spielen Sie acht Klicks und zeigen Sie je Tap die Abweichung in Millisekunden.</li><li>Nehmen Sie den Median der acht Werte als Versatz und ziehen Sie ihn von späteren Taps ab.</li><li>Spielen Sie dieselbe Acht-Noten-Folge mit Versatz aus und an und zeigen Sie beide Trefferzählungen.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>Beispielwerte 70, 75, 78, 80, 82, 85, 90 und 250 ms ergeben den Median 81 ms; der Durchschnitt läge bei etwa 101 ms und würde fast alle echten Taps überkorrigieren. Wer rund 80 ms zu spät tippt, landet mit Versatz nahe null. Sind beide Zählungen gleich, wird der Versatz erst nach der Bewertung abgezogen.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Lassen Sie alle acht Taps außerhalb von 300 ms liegen. Das Spiel soll eine Meldung zeigen, statt aus einer leeren Liste einen Versatz zu berechnen.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/build-a-rhythm-game-with-a-calibration-screen">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-rhythm-game-with-a-calibration-screen.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

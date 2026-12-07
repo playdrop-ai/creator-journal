@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cut one mechanic from a one-room courier prototype and check the round | PlayDrop Creator Journal</title>
+  <meta name="description" content="Cutting a mechanic late in a jam only works if start, failure and finish do not depend on it. Remove the jump and see whether the room still plays as a complete loop.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-game-jam-prototype-in-a-single-room/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-game-jam-prototype-in-a-single-room/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Cut one mechanic from a one-room courier prototype and check the round</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Cutting a mechanic late in a jam only works if start, failure and finish do not depend on it. Remove the jump and see whether the room still plays as a complete loop.</p>
+<figure class="media"><img src="003-make-a-game-jam-prototype-in-a-single-room.png" loading="lazy" alt="Illustrated example: Cut one mechanic from a one-room courier prototype and check the round"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>One room, 16 by 9 tiles. The courier moves 4 tiles per second. Parcel at tile (3,4), drop zone at (14,4), two patrolling hazards crossing columns 8 and 11, a jump key and a 45-second timer. Messages: &#x27;Go&#x27; on start, &#x27;Time is up&#x27; on failure, &#x27;Delivered&#x27; on finish.</p>
+<h2>Run the test</h2>
+<ol><li>Play with the jump key and trigger all three messages: start, a timeout with the parcel undelivered, and a delivery.</li><li>Unbind jump and flatten the hazards into ground-level patrols with at least a two-tile opening between them.</li><li>Return to the start screen and trigger all three outcomes again.</li></ol>
+<h2>What a pass looks like</h2>
+<p>All three messages still appear and the start text mentions no jump. Delivery needs only about 11 tiles of walking, well inside 45 seconds. If the round is impossible, widen the openings or slow the patrols. If the jump key still does something, the binding survived the cut.</p>
+<h2>Try one change</h2>
+<p>Shorten the timer to 15 seconds. Failure should still be reachable by waiting and delivery by playing; if testers cannot lose, lengthen the route.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-game-jam-prototype-in-a-single-room">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-game-jam-prototype-in-a-single-room.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

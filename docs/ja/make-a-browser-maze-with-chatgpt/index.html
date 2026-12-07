@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4×4の迷路を文章で頼み、遊べる版と見比べる | PlayDrop Creator Journal</title>
+  <meta name="description" content="文章で説明された迷路が解けそうに見えても、遊べる版で出口に着けるとは限りません。出口までの道を1本にするか複数にするかを最初の指示に書き、遊べる版でそれが守られているかを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-browser-maze-with-chatgpt/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-browser-maze-with-chatgpt/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>4×4の迷路を文章で頼み、遊べる版と見比べる</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">文章で説明された迷路が解けそうに見えても、遊べる版で出口に着けるとは限りません。出口までの道を1本にするか複数にするかを最初の指示に書き、遊べる版でそれが守られているかを確かめます。</p>
+<figure class="media"><video controls playsinline preload="none" src="014-make-a-browser-maze-with-chatgpt.mp4"></video><figcaption>4×4の迷路を組み、出口までたどる例です。</figcaption></figure>
+<h2>用意するもの</h2>
+<p>4×4のマス目、プレイヤーの点、壁、開始マス1つ、出口マス1つ、矢印キー操作で作ります。ChatGPTには「4×4の迷路を行ごとに書いて。開始は1つ、出口は1つ、出口までの道は1本だけ」と頼み、使った指示文と設定を控えます。返ってきた文章をPlayDrop Studioに貼り、バージョン1を作ります。</p>
+<h2>試す手順</h2>
+<ol><li>返ってきた迷路の行ごとの説明を読み、自分で開始から出口までの道を指でたどって、道の数を書き留める。</li><li>遊べるバージョン1で矢印キーを使い、開始から出口まで実際に進む。壁がすべての道をふさいでいたら、壁を1か所だけ開ける。</li><li>文章と遊べる版で、壁の位置、道の数、難しさの違いをメモに残す。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>遊べる版で出口に着け、道が指示どおり1本なら合格です。文章では解けそうなのに遊べる版で道がない、または2本以上あるときは、遊べる版を信頼します。壁の位置を直すか、指示文に「各行の壁を記号で書く」などの書き方を足して、作り直してください。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>指示を「出口までの道は2本、長さは違う」に変え、同じ手順で比べます。短い道と長い道の手数を数えて、遠回りの道に選ぶ価値があるかを確認します。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-browser-maze-with-chatgpt">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-browser-maze-with-chatgpt.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

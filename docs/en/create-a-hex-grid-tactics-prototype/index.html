@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grass, mud and one unreachable tile on a hex grid | PlayDrop Creator Journal</title>
+  <meta name="description" content="With a fixed movement budget, terrain cost decides which routes exist. Put a mud route beside a grass detour and see what happens as mud gets more expensive.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/create-a-hex-grid-tactics-prototype/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/create-a-hex-grid-tactics-prototype/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Grass, mud and one unreachable tile on a hex grid</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">With a fixed movement budget, terrain cost decides which routes exist. Put a mud route beside a grass detour and see what happens as mud gets more expensive.</p>
+<figure class="media"><video controls playsinline preload="none" src="090-create-a-hex-grid-tactics-prototype.mp4"></video><figcaption>Recorded browser example</figcaption></figure>
+<h2>What to build</h2>
+<p>Seven-by-seven hex grid, one unit with 5 movement points. Grass costs 1, mud costs 2, labelled on each tile. Target T is three tiles away across two mud tiles and one grass tile; a four-tile all-grass detour also reaches T. A mud tile U sits just beyond T.</p>
+<h2>Run the test</h2>
+<ol><li>Highlight the reachable tiles.</li><li>Move to T by the direct route and note the remaining points; reset and use the detour.</li><li>Try to tap U.</li><li>Set mud to 3 and highlight again.</li></ol>
+<h2>What a pass looks like</h2>
+<p>T is highlighted. The direct route costs 5 and leaves 0; the detour costs 4 and leaves 1. U costs at least 6, so it stays unhighlighted and untappable. With mud at 3, the direct route costs 7 and only the detour remains. If U highlights, costs are counted per tile instead of per terrain. If the unit enters U anyway, the move rule disagrees with the highlight.</p>
+<h2>Try one change</h2>
+<p>At mud cost 3 the direct route is a trap. Give it a reason to exist, such as a pickup on the second mud tile, then judge whether a one-point saving is worth the choice.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/create-a-hex-grid-tactics-prototype">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/create-a-hex-grid-tactics-prototype.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

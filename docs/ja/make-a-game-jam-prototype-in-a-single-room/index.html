@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ゲームジャム向け：1部屋の配達ゲームから仕組みを外しても成立するか | PlayDrop Creator Journal</title>
+  <meta name="description" content="締め切りが迫ると、仕組みを削る場面が出ます。削ったあとも開始・失敗・完了が起き、ラウンドが終わるかを先に確かめておく手順です。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-game-jam-prototype-in-a-single-room/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-game-jam-prototype-in-a-single-room/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>ゲームジャム向け：1部屋の配達ゲームから仕組みを外しても成立するか</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">締め切りが迫ると、仕組みを削る場面が出ます。削ったあとも開始・失敗・完了が起き、ラウンドが終わるかを先に確かめておく手順です。</p>
+<figure class="media"><img src="030-make-a-game-jam-prototype-in-a-single-room.png" loading="lazy" alt="考え方を示す図: ゲームジャム向け：1部屋の配達ゲームから仕組みを外しても成立するか"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>宅配員、荷物、受け渡し地点、動く障害物、タイマー、ジャンプキーを1部屋に置きます。ルールは、荷物を拾って45秒以内に受け渡し地点へ着くことです。開始、失敗（時間切れ）、完了で、それぞれメッセージを出します。失敗の条件はタイマーだけに持たせます。</p>
+<h2>試す手順</h2>
+<ol><li>ジャンプありで、開始メッセージ、時間切れ（確認用に5秒へ短縮してもよい）、受け渡しの完了を順に起こす。</li><li>ジャンプを外し、障害物を平らにして、宅配員が通れるようにする。</li><li>スタート画面からもう一度、開始・失敗・完了を起こす。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>仕組みを外したあとも3つのメッセージが出て、ジャンプの説明なしで遊べれば合格です。通れずに完了できないなら、隙間を広げます。失敗の条件が障害物の判定に結びついていると、外したあとに失敗が起きないので、タイマーだけに戻します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>次は動く障害物を外して、同じ3つを確認します。外す仕組みを変えるたびに、どの条件がそれに依存しているかを一覧にします。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-game-jam-prototype-in-a-single-room">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-game-jam-prototype-in-a-single-room.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

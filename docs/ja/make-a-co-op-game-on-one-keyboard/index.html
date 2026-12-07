@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>キーボード1台の協力プレイ：同時押しで落ちるキーを見つけて割り当てを変える | PlayDrop Creator Journal</title>
+  <meta name="description" content="キーボードによっては、同時に押せるキーの組み合わせに限りがあります。移動とスイッチを別々の担当にしたとき、押し続けた状態で入力が落ちないかを、自分の機材で確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-co-op-game-on-one-keyboard/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-co-op-game-on-one-keyboard/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>キーボード1台の協力プレイ：同時押しで落ちるキーを見つけて割り当てを変える</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">キーボードによっては、同時に押せるキーの組み合わせに限りがあります。移動とスイッチを別々の担当にしたとき、押し続けた状態で入力が落ちないかを、自分の機材で確かめます。</p>
+<figure class="media"><img src="029-make-a-co-op-game-on-one-keyboard.png" loading="lazy" alt="考え方を示す図: キーボード1台の協力プレイ：同時押しで落ちるキーを見つけて割り当てを変える"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>走るキャラクター、床のスイッチ3つ、閉じたドアを作ります。1人目は矢印キーで移動し、2人目はQ、W、Eを押している間だけ、それぞれのスイッチが入る設定にします。3つ全部が入った状態でキャラクターがドアに着くと、ドアが開きます。</p>
+<h2>試す手順</h2>
+<ol><li>各担当のキーを単独で押し、反応を確かめる。</li><li>右矢印と上矢印を押したまま、Q、W、Eを1つずつ追加し、どの組み合わせでスイッチが落ちるかを書き留める。</li><li>設定画面でキーの入れ替えを可能にし、落ちたキーを別の範囲のキーに変えて、同じ組み合わせをやり直す。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>押し続けた状態で3つのスイッチと移動が保たれ、ドアが開けば合格です。ある組み合わせで1つが落ちるなら、キーボードの同時押しの制限なので、スイッチ用のキーを別の範囲に移します。結果はキーボードごとに違うため、機種名と落ちた組み合わせを控えてください。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>キー判定をkeyではなくcodeで行い、QWERTY以外の配列でも物理的に同じ位置のキーが反応するかを確認します。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-co-op-game-on-one-keyboard">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-co-op-game-on-one-keyboard.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

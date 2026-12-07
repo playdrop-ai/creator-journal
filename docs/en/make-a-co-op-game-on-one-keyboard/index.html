@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One keyboard, two players: split the keys and test them together | PlayDrop Creator Journal</title>
+  <meta name="description" content="Some keyboards cannot report certain key combinations at once, so a co-op split can fail only when both players press keys together. Log the held keys and decide from the log.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-co-op-game-on-one-keyboard/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-co-op-game-on-one-keyboard/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>One keyboard, two players: split the keys and test them together</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Some keyboards cannot report certain key combinations at once, so a co-op split can fail only when both players press keys together. Log the held keys and decide from the log.</p>
+<figure class="media"><img src="016-make-a-co-op-game-on-one-keyboard.png" loading="lazy" alt="Split keyboard with WASD for movement and J or K for switches, followed by simultaneous-key and remap examples."><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>The runner moves with the arrow keys (Player One). Player Two toggles three floor switches with Q, W and E. The door opens only when all three switches are on and the runner stands on the door tile. A debug line lists every key code currently held, read from event.code.</p>
+<h2>Run the test</h2>
+<ol><li>Press each key alone and confirm it registers.</li><li>Hold Right and Up, then add Q, W and E one at a time while watching the debug line.</li><li>Test the door three ways: two switches on with the runner at the door; three on with the runner away; three on with the runner at the door.</li></ol>
+<h2>What a pass looks like</h2>
+<p>The debug line lists all five codes. The door stays shut in the first two door cases and opens in the third. If a code drops from the list while the others are held, the keyboard is not reporting that combination, and no code change fixes it. Offer a remap screen that moves Player Two to another key cluster and rejects duplicates and arrow keys.</p>
+<h2>Try one change</h2>
+<p>Hold Shift as well, as a run key would require, and repeat the chord test on your own laptop.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-co-op-game-on-one-keyboard">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-co-op-game-on-one-keyboard.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three-lane swipe runner: a clear lane must also be reachable | PlayDrop Creator Journal</title>
+  <meta name="description" content="An open lane only counts if one swipe can reach it before the row arrives. Check generated rows for blocked lanes, then replay one fixed row with an early and a late swipe.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-three-lane-swipe-runner/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-three-lane-swipe-runner/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Three-lane swipe runner: a clear lane must also be reachable</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">An open lane only counts if one swipe can reach it before the row arrives. Check generated rows for blocked lanes, then replay one fixed row with an early and a late swipe.</p>
+<figure class="media"><video controls playsinline preload="none" src="021-make-a-three-lane-swipe-runner.mp4"><track kind="captions" srclang="en" label="English captions" src="021-make-a-three-lane-swipe-runner.vtt" default></video><figcaption>The recording compares two swipe timings on the same obstacle row, then shows a separate full run.</figcaption></figure>
+<h2>What to build</h2>
+<p>Three lanes, runner starts in the middle. Swipe threshold 40 px; one swipe changes one lane over 0.1 s; swiping at an edge does nothing. A row spawns every 1.2 s with one blocked lane and coins in the other two.</p>
+<h2>Run the test</h2>
+<ol><li>Generate 50 rows and count the blocked lanes in each.</li><li>Use a fixed row blocking the middle lane and swipe left 0.5 s before it arrives.</li><li>Replay it, swiping left 0.05 s before arrival.</li><li>Drag 30 px, then 45 px.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Every generated row has exactly one blocked lane; reject any with two or three. The 0.5 s swipe survives. The 0.05 s swipe hits, because only half of the 0.1 s lane change is done. A 30 px drag does nothing and 45 px moves one lane. If both swipes survive, collision is reading the target lane instead of the current position.</p>
+<h2>Try one change</h2>
+<p>Shorten the spawn interval to 0.2 s. Two forced lane changes need 0.2 s in total, so find the spacing where your checker must start flagging row pairs.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-three-lane-swipe-runner">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-three-lane-swipe-runner.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

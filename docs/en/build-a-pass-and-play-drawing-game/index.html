@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pass-and-play drawing game: a handoff screen that hides the last answer | PlayDrop Creator Journal</title>
+  <meta name="description" content="Passing a device hands over whatever is on screen. A cover screen has to replace the previous answer before the next player sees anything.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/build-a-pass-and-play-drawing-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/build-a-pass-and-play-drawing-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Pass-and-play drawing game: a handoff screen that hides the last answer</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Passing a device hands over whatever is on screen. A cover screen has to replace the previous answer before the next player sees anything.</p>
+<figure class="media"><img src="040-build-a-pass-and-play-drawing-game.png" loading="lazy" alt="Four-step diagram of a pass-and-play drawing game with a handoff screen that masks the previous answer"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Three rounds, two players alternating. The drawer sees a word, draws with one pen size for 45 seconds and taps Done. A full-screen cover reads &#x27;Pass the device&#x27; with a Ready button. The guesser types one guess, then the sketch and answer appear. A matching guess scores 1.</p>
+<h2>Run the test</h2>
+<ol><li>Draw and tap Done; check the first frame of the cover.</li><li>On the guesser&#x27;s screen, search the page for the answer text before the guess is submitted, with select-all or the element inspector.</li><li>Let the timer run out instead of tapping Done.</li><li>Play all three rounds.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Done and timeout both go to the cover, the canvas locks at zero, and the answer is absent from the page until the guess is submitted. After round three a results screen shows scores. If the old answer flashes, hide it before switching screens. If it exists under an overlay, remove it rather than cover it.</p>
+<h2>Try one change</h2>
+<p>Tap Ready twice quickly. The second tap must not skip the guess screen or submit an empty guess.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/build-a-pass-and-play-drawing-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-pass-and-play-drawing-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

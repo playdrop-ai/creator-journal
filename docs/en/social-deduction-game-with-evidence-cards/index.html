@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two roles, two halves of a clue: testing evidence-card design | PlayDrop Creator Journal</title>
+  <meta name="description" content="If both players see the same evidence, they repeat each other instead of verifying. Give the Guard the time and the Curator the location, and check that neither can settle a clue a">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/social-deduction-game-with-evidence-cards/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/social-deduction-game-with-evidence-cards/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Two roles, two halves of a clue: testing evidence-card design</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">If both players see the same evidence, they repeat each other instead of verifying. Give the Guard the time and the Curator the location, and check that neither can settle a clue alone.</p>
+<figure class="media"><img src="085-social-deduction-game-with-evidence-cards.png" loading="lazy" alt="Illustrated example: Two roles, two halves of a clue: testing evidence-card design"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Four suspects, six evidence cards, each tied to one suspect, every suspect holding at least one. Example: Ines says she was in the sculpture hall at 14:08. Her Torn Ticket card shows time 14:08 to the Guard and location &#x27;side-door scanner&#x27; to the Curator. Two players, one role each, and an accusation button.</p>
+<h2>Run the test</h2>
+<ol><li>List all six cards with time and location and tick off each suspect that has a card.</li><li>Ask each role alone whether Ines&#x27;s alibi holds.</li><li>Let them compare the ticket card.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Alone, the Guard sees a matching time and the Curator sees only a scanner location, so neither can decide. Together they learn the scanner is at the side door, not the hall, and flag the mismatch. If one role can decide alone, move a detail to the other. If every clue matches, add a false card so a comparison can fail.</p>
+<h2>Try one change</h2>
+<p>Add a decoy card whose time and place both fit a suspect&#x27;s story, while that suspect&#x27;s other card contradicts it. Check that only cross-reading two cards exposes it.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/social-deduction-game-with-evidence-cards">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/social-deduction-game-with-evidence-cards.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

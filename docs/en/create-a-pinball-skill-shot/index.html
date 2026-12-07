@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuning a pinball skill shot: mark the landings before adding lights | PlayDrop Creator Journal</title>
+  <meta name="description" content="Before adding a flashing light, mark where each launch lands. If two strengths end in the same lane, the skill shot has fewer outcomes than it appears to.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/create-a-pinball-skill-shot/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/create-a-pinball-skill-shot/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Tuning a pinball skill shot: mark the landings before adding lights</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Before adding a flashing light, mark where each launch lands. If two strengths end in the same lane, the skill shot has fewer outcomes than it appears to.</p>
+<figure class="media"><img src="033-create-a-pinball-skill-shot.png" loading="lazy" alt="pinball ramp diagram showing three launch strengths and their landing lanes"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Hold to charge: power rises from 0 to 100 over two seconds and the ball launches on release. Scripted releases at 0.6 s, 1.2 s and 1.8 s give power 30, 60 and 90. Two lanes: 50 points and 200 points. Lights, sound and scoring off; draw a debug marker where the ball first lands.</p>
+<h2>Run the test</h2>
+<ol><li>Fire the three scripted launches and write down the three landing spots.</li><li>Tune the ramp until medium lands in the 50 lane and strong in the 200 lane, changing one thing per round; squaring the power curve (0.6 becomes 0.36, 0.9 becomes 0.81) widens the gap.</li><li>Release at 1.1 s and 1.3 s.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Weak lands short of both lanes, medium in the 50 lane, strong in the 200 lane. If medium and strong share the 200 lane, widen the power gap or reshape the ramp. Releases at 1.1 s and 1.3 s should still give medium&#x27;s lane; if not, the lane is too narrow for human timing.</p>
+<h2>Try one change</h2>
+<p>Hold the charge for four seconds. Power should stay clamped at 100, and the shot must never wrap around into a weak launch.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/create-a-pinball-skill-shot">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/create-a-pinball-skill-shot.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

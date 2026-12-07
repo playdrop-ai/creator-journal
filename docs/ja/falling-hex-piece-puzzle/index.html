@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>六角形盤面の落ち物パズル：細い隙間に入るピースと消去条件 | PlayDrop Creator Journal</title>
+  <meta name="description" content="六角形の盤面では隣のマスが6方向あり、回転は60度刻みです。幅1マスの隙間にピースがどの向きで入るかを見て、四角い盤面との違いを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/falling-hex-piece-puzzle/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/falling-hex-piece-puzzle/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>六角形盤面の落ち物パズル：細い隙間に入るピースと消去条件</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">六角形の盤面では隣のマスが6方向あり、回転は60度刻みです。幅1マスの隙間にピースがどの向きで入るかを見て、四角い盤面との違いを確かめます。</p>
+<figure class="media"><video controls playsinline preload="none" src="107-falling-hex-piece-puzzle.mp4"></video><figcaption>録画の盤面は60度回転し、同じ色のタイルが4つ一直線に並ぶと消えます。</figcaption></figure>
+<h2>用意するもの</h2>
+<p>幅7マスの六角形盤面に、3つのオリジナルピース（棒＝3マスの直線、曲がり、三角）を作ります。回転ボタンは60度刻みです。同じ色の4マスが接したら消え、上のピースが落ちます。盤面の一か所に、深さ3マスで幅1マスの隙間を作ります。</p>
+<h2>試す手順</h2>
+<ol><li>各ピースを6回回転させ、盤面の端でも外へはみ出さないか見る。</li><li>同じ色の4マスが接する配置を作り、消えて上が落ちることを確かめる。</li><li>棒を隙間の上から落とし、回転の向きごとに入るかどうかを書き留める。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>棒は3つの向きのうち、隙間に沿った1つだけが入るなら、細い隙間が回転の判断を求めています。すべて入るなら隙間が広すぎ、どれも入らないなら回転の軸を見直します。消去が起きないなら、隣接6方向の判定を確認します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>消去条件を「同じ方向に5マスつながったら消える」に変え、棒の向きで消せる列が変わるかを確かめます。四角い盤面との違いを、隣接方向の数、回転の刻み、消去ルールの3点から2つ書き留めます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/falling-hex-piece-puzzle">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/falling-hex-piece-puzzle.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testing keyboard and trackpad input on the same maze | PlayDrop Creator Journal</title>
+  <meta name="description" content="A maze that accepts arrow keys and trackpad clicks has two input paths into one movement rule. Check that both produce identical moves, and that clicks outside the rule do nothing.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-browser-game-on-a-chromebook-trackpad-and-keys/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-browser-game-on-a-chromebook-trackpad-and-keys/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Testing keyboard and trackpad input on the same maze</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A maze that accepts arrow keys and trackpad clicks has two input paths into one movement rule. Check that both produce identical moves, and that clicks outside the rule do nothing.</p>
+<figure class="media"><img src="026-make-a-browser-game-on-a-chromebook.png" loading="lazy" alt="Small browser maze with an orange character at its first narrow turn and an arrow-key and drag control panel."><figcaption>The image shows the maze in a desktop browser.</figcaption></figure>
+<h2>What to build</h2>
+<p>Six-by-six maze, 48 px tiles, start top-left, exit bottom-right, walls arranged so the shortest route is 14 moves. A click moves the player only onto an orthogonally adjacent open tile. Log each move as a tile coordinate.</p>
+<h2>Run the test</h2>
+<ol><li>Solve with arrow keys only and save the log.</li><li>Reload and solve with clicks on adjacent tiles only; save that log.</li><li>Click a tile two steps away, a diagonal tile, a wall tile and the player&#x27;s own tile.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Both logs list the same 14 positions, and the four invalid clicks add no entries. If clicks miss near tile edges, the hit area is smaller than the tile; enlarge it to the full 48 px square. If the logs differ, the two paths use separate movement code; route both through one move function.</p>
+<h2>Try one change</h2>
+<p>Click and drag across three tiles in one gesture. Decide whether that is one move, three moves or ignored, write the rule down, and confirm keys obey the same rule.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-browser-game-on-a-chromebook">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-browser-game-on-a-chromebook.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

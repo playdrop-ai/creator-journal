@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Does a faster handoff raise completed orders in a two-player tea shop? | PlayDrop Creator Journal</title>
+  <meta name="description" content="Change one delay and keep everything else fixed. Equal order counts are an answer too: they say the handoff is not your bottleneck.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/two-player-tea-shop-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/two-player-tea-shop-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Does a faster handoff raise completed orders in a two-player tea shop?</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Change one delay and keep everything else fixed. Equal order counts are an answer too: they say the handoff is not your bottleneck.</p>
+<figure class="media"><img src="058-two-player-tea-shop-game.png" loading="lazy" alt="Illustrated example: Does a faster handoff raise completed orders in a two-player tea shop?"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Player one (WASD) brews and player two (arrow keys) serves; both walk at 120 pixels per second. A shelf holds each cup for the handoff delay before it can be picked up. Orders arrive every 5 s from a fixed seed, brewing takes 4 s, a round lasts one minute.</p>
+<h2>Run the test</h2>
+<ol><li>Hold D and Left together and check that both players move.</li><li>Play one round with a 2 s handoff and record completed orders.</li><li>Play with a 1 s handoff and the same seed and record again.</li><li>Repeat each setting once more.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Both settings use the same order list. If the totals differ by more than two runs of the same setting differ from each other, the handoff matters. If they match, look at brew time or walking distance. If the order lists differ, fix the seed before reading any total.</p>
+<h2>Try one change</h2>
+<p>Keep the handoff at 2 s and shorten brewing instead, then compare. The larger change in completed orders points to the real bottleneck.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/two-player-tea-shop-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/two-player-tea-shop-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

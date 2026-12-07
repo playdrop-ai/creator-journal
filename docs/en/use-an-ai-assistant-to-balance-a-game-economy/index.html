@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Same five purchases, two price lists: reading a balance graph | PlayDrop Creator Journal</title>
+  <meta name="description" content="Replay one fixed purchase path before and after a price change. A change to an item you buy once can only show up once.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/use-an-ai-assistant-to-balance-a-game-economy/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/use-an-ai-assistant-to-balance-a-game-economy/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Same five purchases, two price lists: reading a balance graph</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Replay one fixed purchase path before and after a price change. A change to an item you buy once can only show up once.</p>
+<figure class="media"><img src="069-use-an-ai-assistant-to-balance-a-game-economy.png" loading="lazy" alt="Line chart comparing a player"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Items cost 10, 25 and 40 coins. Start with 30 coins; each round adds 20 coins before you buy. Path: round 1 buy 25, round 2 buy 10, round 3 buy 10, round 4 nothing, round 5 buy 40. No random bonuses.</p>
+<h2>Run the test</h2>
+<ol><li>Run the path and record the balance after each round.</li><li>Raise only the 40-coin price to 50 and replay the same path.</li><li>Graph both balance lines.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Baseline balances are 25, 35, 45, 65, 45. With the new price they are 25, 35, 45, 65, 35. The lines coincide until round five, then differ by 10. If earlier rounds differ, something else changed or random income is still on. A single-round gap also tells you this path barely exercises the change.</p>
+<h2>Try one change</h2>
+<p>Raise the price to 90 instead. The balance before round five is 85, so the purchase must be refused and the balance must stay at 85, never going negative.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/use-an-ai-assistant-to-balance-a-game-economy">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/use-an-ai-assistant-to-balance-a-game-economy.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

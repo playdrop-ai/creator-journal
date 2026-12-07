@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ゴーストで2周目と比べる：毎秒30サンプルの位置と向きの記録 | PlayDrop Creator Journal</title>
+  <meta name="description" content="ゴーストを描画フレームではなく経過時間で選んだサンプルから再生すると、画面のフレームレートが変わっても同じペースで走ります。あわせて、ゴーストを当たり判定から外します。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/build-a-time-trial-racing-ghost/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/build-a-time-trial-racing-ghost/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>ゴーストで2周目と比べる：毎秒30サンプルの位置と向きの記録</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">ゴーストを描画フレームではなく経過時間で選んだサンプルから再生すると、画面のフレームレートが変わっても同じペースで走ります。あわせて、ゴーストを当たり判定から外します。</p>
+<figure class="media"><img src="028-build-a-time-trial-racing-ghost.png" loading="lazy" alt="考え方を示す図: ゴーストで2周目と比べる：毎秒30サンプルの位置と向きの記録"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>上から見た車、スタートラインのある楕円のコース、周回タイマー、半透明のゴーストを用意します。スタートラインを通過してから次に通過するまで、毎秒30サンプルで位置x、yと向きを配列に記録します。40秒の周回なら約1200サンプルになります。</p>
+<h2>試す手順</h2>
+<ol><li>1周目を走り、配列の長さが走行秒数×30に近いことを確かめる。</li><li>2周目の経過時間が12.5秒のとき、表示するサンプル番号が375になることをログで確かめる。</li><li>ゴーストを半透明で車の下に描き、物理から外して、車を重ねて走り衝突しないか見る。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>番号375が選ばれ、ゴーストが1周目の軌跡をなぞり、車が重なっても止まらなければ合格です。ゴーストが震えるなら、隣り合うサンプルを混ぜて補間します。車が止まるなら、ゴーストが物理に残っているので外します。12.5をそのままサンプル番号に使うと、ゴーストが大きく遅れます。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>最初の右コーナーで、2周目だけステアリングを長く入力し、ゴーストと車の距離が車1台分を超える最初のサンプル番号を読みます。表示のフレームレートを変えても同じ番号になるかも確かめます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/build-a-time-trial-racing-ghost">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-time-trial-racing-ghost.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

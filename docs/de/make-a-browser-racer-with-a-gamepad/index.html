@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Controller mitten in der Kurve abgezogen: Tastatur-Fallback zuerst | PlayDrop Creator Journal</title>
+  <meta name="description" content="Bevor Sie Controller-Unterstützung versprechen, muss das Spiel das Abziehen überstehen. Eine gute Wahl: nahtlos auf die Tastatur umschalten, gehaltene Eingaben löschen und den Wech">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/make-a-browser-racer-with-a-gamepad/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/make-a-browser-racer-with-a-gamepad/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Controller mitten in der Kurve abgezogen: Tastatur-Fallback zuerst</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Bevor Sie Controller-Unterstützung versprechen, muss das Spiel das Abziehen überstehen. Eine gute Wahl: nahtlos auf die Tastatur umschalten, gehaltene Eingaben löschen und den Wechsel kurz anzeigen.</p>
+<figure class="media"><video controls playsinline preload="none" src="037-make-a-browser-racer-with-a-gamepad.mp4"></video><figcaption>Mit simuliertem Controller-Abbruch und Tastatur als Ersatz.</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Ein Auto in der Draufsicht, eine Oval-Strecke, ein Zeitmesser für drei Runden. Stick lenkt, eine Taste bremst, eine startet neu; gespiegelt auf Pfeiltasten, Leertaste und R. Der Controller wird mitten in einer Runde getrennt.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Belegen Sie alle drei Aktionen doppelt. Driftet das Auto bei zentriertem Stick, ergänzen Sie eine Totzone.</li><li>Zählen Sie eine Runde erst nach einem Mittelpunkt-Checkpoint, sonst wird beim Überfahren der Linie doppelt gezählt.</li><li>Lenken Sie voll ein und ziehen Sie dann den Controller ab. Fahren Sie auf der Tastatur weiter.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>Das Auto lenkt nicht weiter in die Kurve, die Tastatur übernimmt Lenken, Bremsen und Neustart, und die Rundenzählung läuft weiter. Bleibt die Lenkung hängen, wird der letzte Stickwert beim Trennen (Ereignis gamepaddisconnected) nicht gelöscht.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Stecken Sie den Controller mitten in der Runde wieder an und prüfen Sie, ob er wieder übernimmt, ohne dass ein alter Tastenzustand das Auto stört.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/make-a-browser-racer-with-a-gamepad">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-browser-racer-with-a-gamepad.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

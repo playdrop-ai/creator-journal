@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini golf: the same putt over a left slope and a right slope | PlayDrop Creator Journal</title>
+  <meta name="description" content="A slope is only a mechanic if the same shot ends somewhere visibly different. Put one fixed putt over each slope, then check that a miss stays where it stopped.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/create-a-mini-golf-putting-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/create-a-mini-golf-putting-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Mini golf: the same putt over a left slope and a right slope</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A slope is only a mechanic if the same shot ends somewhere visibly different. Put one fixed putt over each slope, then check that a miss stays where it stopped.</p>
+<figure class="media"><img src="041-create-a-mini-golf-putting-game.png" loading="lazy" alt="Overhead mini golf diagram showing a drag-to-aim putt on two slopes and a marker at the ball"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Overhead green 400 px wide and 600 px tall, tee at (200,540), cup at (200,150). Dragging backward shows an aim line; a 120 px drag is full power, crossing about three quarters of the green. A slope patch spans y 300 to 400 and pushes the ball sideways, left in one run and right in the next.</p>
+<h2>Run the test</h2>
+<ol><li>Putt straight up with a 90 px drag on a flat green and mark where the ball stops.</li><li>Repeat the same drag over the left slope, then over the right slope.</li><li>After a miss, drag again without pressing reset.</li></ol>
+<h2>What a pass looks like</h2>
+<p>The flat putt stops near x=200, the left slope ends at a smaller x and the right slope at a larger x by a similar amount. The second drag starts from the resting spot and adds one stroke; the ball does not return to the tee. If both slopes land together, the patch misses the path or the push is too weak.</p>
+<h2>Try one change</h2>
+<p>Stop a ball inside a slope patch. Decide whether a slow ball keeps creeping, add a rest threshold so it settles, and test that it does.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/create-a-mini-golf-putting-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/create-a-mini-golf-putting-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

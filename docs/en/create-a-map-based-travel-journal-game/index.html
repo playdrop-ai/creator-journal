@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferry first or lighthouse first: test both routes of a travel journal | PlayDrop Creator Journal</title>
+  <meta name="description" content="Players choose their own route, so a journal and its lock must not depend on visit order. Check both orders and a repeat visit.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/create-a-map-based-travel-journal-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/create-a-map-based-travel-journal-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Ferry first or lighthouse first: test both routes of a travel journal</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Players choose their own route, so a journal and its lock must not depend on visit order. Check both orders and a repeat visit.</p>
+<figure class="media"><img src="049-create-a-map-based-travel-journal-game.png" loading="lazy" alt="Two captured browser journal routes. One records the ferry first, the other records the lighthouse first. Both reveal the same final location."><figcaption>Replaying the ferry and lighthouse in both orders records the same clues and unlocks the finale.</figcaption></figure>
+<h2>What to build</h2>
+<p>A map with three stops: Ferry (clue &#x27;departs 07:40&#x27;), Lighthouse (clue &#x27;green lamp&#x27;) and a locked Old Pier. Each clue goes into its own journal slot the first time it is found. Old Pier opens when both slots are filled.</p>
+<h2>Run the test</h2>
+<ol><li>Visit Ferry, then Lighthouse, then Old Pier.</li><li>Reset. Visit Lighthouse, then Ferry, then Old Pier.</li><li>Reset. Visit Ferry twice, then try Old Pier.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Both orders produce the same two journal entries and open the pier. The double Ferry visit leaves one entry and the pier locked. If the pier opens after the double visit, the condition counts visits instead of distinct clues. If a clue appears twice, a second visit is not guarded.</p>
+<h2>Try one change</h2>
+<p>Reload the page between the first and second stop. The first clue must still be in the journal; if it is gone, add saving.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/create-a-map-based-travel-journal-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/create-a-map-based-travel-journal-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

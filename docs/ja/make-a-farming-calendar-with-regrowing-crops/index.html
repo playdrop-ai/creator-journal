@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>10ターンで比べる：一度きりの作物と再収穫できる作物 | PlayDrop Creator Journal</title>
+  <meta name="description" content="収穫が早くても一度きりの作物は、再び実る作物に途中で追い抜かれることがあります。収穫日の表示を作りながら、どのターンで逆転するかを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-farming-calendar-with-regrowing-crops/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-farming-calendar-with-regrowing-crops/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>10ターンで比べる：一度きりの作物と再収穫できる作物</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">収穫が早くても一度きりの作物は、再び実る作物に途中で追い抜かれることがあります。収穫日の表示を作りながら、どのターンで逆転するかを確かめます。</p>
+<figure class="media"><img src="047-make-a-farming-calendar-with-regrowing-crops.png" loading="lazy" alt="一度きりの作物と再収穫できる作物を10ターンで比べるカレンダー図。ピンのリンク先:https://www.playdrop.ai/ja/create/learn/make-a-farming-calendar-with-regrowing-crops"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>畑を2つ、ターンカウンタ、所持コインを用意します。作物Aは2ターンで実り、3コインで1回だけ収穫できます。作物Bは4ターンで実り、収穫すると2コインで、その後は2ターンごとに再び実ります。それぞれに「Next harvest: turn N」を表示します。</p>
+<h2>試す手順</h2>
+<ol><li>ターン終了ボタンで、植え替えなしに10ターン進める。</li><li>Bを収穫した直後の表示が、毎回「収穫したターン+2」になっているか見る。</li><li>ターン4、6、10の時点で、AとBのコイン合計を書き留める。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>Bはターン4、6、8、10に収穫されるので、ターン10でBは8コイン、Aは3コインになるはずです。ターン4の収穫後の表示はturn 6です。turn 5なら再成長の時間を無視し、turn 8なら2倍にしています。Bが二度と実らないなら、収穫後に削除せず、タイマーをリセットします。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>累計はターン4でAが3、Bが2、ターン6でBが4になり逆転します。Bの売値を1に下げて、ターン10で初めてBが上回ることを確かめ、逆転するターンの動きを見ます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-farming-calendar-with-regrowing-crops">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-farming-calendar-with-regrowing-crops.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two timers, one kitchen: can the overcooked order still be saved? | PlayDrop Creator Journal</title>
+  <meta name="description" content="A recovery window only creates a dilemma if rescuing the ruined order costs time the other order needs. Fix the arithmetic first, then watch which order testers serve.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/design-a-timed-recipe-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/design-a-timed-recipe-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Two timers, one kitchen: can the overcooked order still be saved?</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A recovery window only creates a dilemma if rescuing the ruined order costs time the other order needs. Fix the arithmetic first, then watch which order testers serve.</p>
+<figure class="media"><video controls playsinline preload="none" src="008-design-a-timed-recipe-game.mp4"></video><figcaption>Recorded browser example</figcaption></figure>
+<h2>What to build</h2>
+<p>One cook, one pan, no walking time. Order A is overcooked and recoverable: 5 s of pan-scraping plus 3 s to plate. Order B is correct but unplated: chop 3 s, cook 8 s, plate 3 s. A expires at 20 s, B at 30 s. Both arrive at 0 s.</p>
+<h2>Run the test</h2>
+<ol><li>Serve B first, then rescue A.</li><li>Reset, rescue A first, then make B.</li><li>Let a new tester play without explanation and note which order they start.</li></ol>
+<h2>What a pass looks like</h2>
+<p>B first finishes at 14 s, and A&#x27;s rescue would end at 22 s, so A has expired at 20 s. A first finishes A at 8 s and B at 22 s, so both are served. If every order saves both, the recovery is too cheap; if none does, too costly. If testers always start with B and lose A, show A&#x27;s countdown so the cost is visible.</p>
+<h2>Try one change</h2>
+<p>If the scrape feels unfair, make it 7 s. To force a real trade-off, shorten B&#x27;s timer to 21 s: either order now loses exactly one order.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/design-a-timed-recipe-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/design-a-timed-recipe-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

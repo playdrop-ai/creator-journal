@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三つの報酬と二つのルート：選択が結果を変えているか確かめる | PlayDrop Creator Journal</title>
+  <meta name="description" content="報酬を選ばせても、最終的な状態が同じなら選択に意味はありません。同じ初期装備から2つのルートを遊び、最終ステータスが分かれるかを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/branching-room-reward-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/branching-room-reward-game/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>三つの報酬と二つのルート：選択が結果を変えているか確かめる</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">報酬を選ばせても、最終的な状態が同じなら選択に意味はありません。同じ初期装備から2つのルートを遊び、最終ステータスが分かれるかを確かめます。</p>
+<figure class="media"><video controls playsinline preload="none" src="093-branching-room-reward-game.mp4"></video><figcaption>ブラウザでの操作例</figcaption></figure>
+<h2>用意するもの</h2>
+<p>主人公のトークン、報酬の3部屋、ランタン、ブーツ、お守りのカード、最終ステータス表を作ります。初期値は体力10、速さ2、視界1です。ブーツは速さ+1、ランタンは視界+2、お守りは体力+2とします。ルートAはブーツ、ランタンの順、ルートBはランタン、お守りの順に進みます。</p>
+<h2>試す手順</h2>
+<ol><li>初期装備でルートAを最後まで遊び、最終ステータスを読む。</li><li>同じ初期装備でルートBを最後まで遊び、最終ステータスを読む。</li><li>各部屋で、選んだ報酬が表示される値を1つ変えているかを確かめる。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>ルートAは体力10、速さ3、視界3、ルートBは体力12、速さ2、視界3になり、2つが違えば合格です。最終値が同じなら、報酬の効果をもっと違うものにします。ルートが途中で止まるなら、その部屋の出口のつなぎを見直します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>ルートC（お守り、ブーツ）を足して、3つの最終ステータスを比べます。どれかのルートがほかのすべてより良いなら、選択になっていないので、効果を調整します。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/branching-room-reward-game">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/branching-room-reward-game.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

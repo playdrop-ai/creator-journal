@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5人でも最後の推理が成立するか：贈り物当てゲームの人数確認 | PlayDrop Creator Journal</title>
+  <meta name="description" content="人数が奇数だと、ペア前提の処理や、全員の回答を待つ処理が止まりやすくなります。贈り主を除いた有効な回答者だけを数える設計を、5人と4人で確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/build-a-holiday-gift-exchange-guessing-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/build-a-holiday-gift-exchange-guessing-game/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>5人でも最後の推理が成立するか：贈り物当てゲームの人数確認</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">人数が奇数だと、ペア前提の処理や、全員の回答を待つ処理が止まりやすくなります。贈り主を除いた有効な回答者だけを数える設計を、5人と4人で確かめます。</p>
+<figure class="media"><img src="080-build-a-holiday-gift-exchange-guessing-game.png" loading="lazy" alt="考え方を示す図: 5人でも最後の推理が成立するか：贈り物当てゲームの人数確認"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>5つの席に架空のプレイヤーと架空の贈り物カードを1枚ずつ割り当て、ヒント欄を各1つ付けます。贈り主の名前は公開まで表示しません。ヒントを1つずつ出し、贈り主を除く全員に推理ボタンを出します。公開で正解者に1点を与えます。</p>
+<h2>試す手順</h2>
+<ol><li>5人で、各ヒントごとに推理ボタンが4つになり、贈り主が含まれないことを確かめる。</li><li>5人で最後のヒントまで進め、公開と得点表示が出るかを見る。</li><li>4人に減らして、最初から最後まで同じ手順を繰り返す。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>5人では各ヒントに4つ、4人では3つのボタンが出て、どちらでも公開と得点まで進めば合格です。ボタンに贈り主が出るなら除外します。奇数の人数で止まるなら、全員分の回答を待たず、有効な回答者の数だけを待つようにします。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>推理者の1人が回答せずに時間切れになる場合を加えます。回答済みの人数が有効な回答者に満たなくても公開へ進むかを決め、止まらないことを確かめます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/build-a-holiday-gift-exchange-guessing-game">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-holiday-gift-exchange-guessing-game.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

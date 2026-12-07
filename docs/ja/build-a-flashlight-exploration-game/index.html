@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>懐中電灯の電池が少ないとき、光なしでも出口に向かえるか | PlayDrop Creator Journal</title>
+  <meta name="description" content="電池が少ないと光の範囲が縮み、目印が見えなくなります。出口には光以外の手がかりを置き、暗くなっても向かえるかを、数値を決めた廊下で確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/build-a-flashlight-exploration-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/build-a-flashlight-exploration-game/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>懐中電灯の電池が少ないとき、光なしでも出口に向かえるか</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">電池が少ないと光の範囲が縮み、目印が見えなくなります。出口には光以外の手がかりを置き、暗くなっても向かえるかを、数値を決めた廊下で確かめます。</p>
+<figure class="media"><video controls playsinline preload="none" src="067-build-a-flashlight-exploration-game.mp4"></video><figcaption>録画では、暗い画面で電池の残量と出口の目印を見比べます。操作の手がかりは画面に出ます。</figcaption></figure>
+<h2>用意するもの</h2>
+<p>12マスの廊下を作ります。キャラクターは1マス目から毎秒0.5マスで歩きます。電池は100から始まって毎秒1減り、光の半径は電池に比例します。5マス目に電池（+30）、8マス目に像、12マス目に低くうなり、ひし形をした出口を置きます。</p>
+<h2>試す手順</h2>
+<ol><li>電池100と20で光の範囲を比べ、20のほうが小さいことを確かめる。</li><li>電池20から始め、電池を拾わずに歩く。電池が0になっても、音と形で出口の方向が分かるかを見る。</li><li>もう一度電池20から始め、電池を拾って出口まで歩く。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>電池を拾えば、計算上は電池が28ほど残って出口に着きます。拾わない場合は20秒で電池が尽き、出口の1マス手前で光が消えるので、その後はうなりとひし形だけで進めれば合格です。低い光で電池が見つからないなら、電池に光や音の手がかりを足します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>うなりを消して同じ歩きをやり直し、次に形だけを消して試します。出口の手がかりを1つしか残せないなら、暗闇でどれが最も役立つかを比べます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/build-a-flashlight-exploration-game">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-flashlight-exploration-game.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

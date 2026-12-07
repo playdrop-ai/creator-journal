@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charades timer: what does the next team see after a pass? | PlayDrop Creator Journal</title>
+  <meta name="description" content="Turn state should reset every turn while team scores persist. Trace two turns on a ten-card deck to check the next team&#x27;s first clue and pass count.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-team-charades-timer/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-team-charades-timer/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Charades timer: what does the next team see after a pass?</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Turn state should reset every turn while team scores persist. Trace two turns on a ten-card deck to check the next team&#x27;s first clue and pass count.</p>
+<figure class="media"><img src="084-make-a-team-charades-timer.png" loading="lazy" alt="Illustrated example: Charades timer: what does the next team see after a pass?"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Clue cards P1 to P10, teams A and B, 60-second turns, giver order A1, B1, A2. Correct adds a point, Pass adds a pass only, and the deck advances on correct, pass and timer expiry. Turn 1 (A1): P1 correct, P2 pass, P3 correct, timer ends on P4. Turn 2 (B1): P5 correct, P6 pass, P7 pass, P8 correct, timer ends on P9.</p>
+<h2>Run the test</h2>
+<ol><li>Play turn 1 and check the summary: 2 correct, 1 pass.</li><li>Start turn 2 and read the first clue and the pass counter.</li><li>Finish turn 2 and start turn 3.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Turn 2 opens on P5 with 0 passes. Turn 3 opens on P10 with 0 passes and giver A2, while Team A&#x27;s 2 points and both summaries remain. If turn 2 opens on P4, the timer-expiry path forgot to advance the deck. If the pass counter starts at 1, it is shared across teams.</p>
+<h2>Try one change</h2>
+<p>End a turn on the last card in the deck, then start the next one. Decide whether to reshuffle, and prevent an immediate repeat of the clue just seen.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-team-charades-timer">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-team-charades-timer.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

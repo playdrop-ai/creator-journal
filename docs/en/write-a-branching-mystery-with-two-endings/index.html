@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One notebook flag, two mystery endings | PlayDrop Creator Journal</title>
+  <meta name="description" content="A branching mystery can hang on one flag. If the name used to set it differs from the name used to read it, the good ending silently disappears.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/write-a-branching-mystery-with-two-endings/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/write-a-branching-mystery-with-two-endings/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>One notebook flag, two mystery endings</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A branching mystery can hang on one flag. If the name used to set it differs from the name used to read it, the good ending silently disappears.</p>
+<figure class="media"><img src="027-write-a-branching-mystery-with-two-endings.png" loading="lazy" alt="Two captured endings of a branching mystery. The right-hand ending shows a missing gem without the boot print. The left-hand ending shows the recovered gem after recording the print."><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Three scenes: Dock (start), Ferry-keeper (witness) and Ending. At the Dock the player picks &#x27;Inspect the boat shed&#x27; or &#x27;Ask the baker&#x27;. Only the shed choice sets the notebook flag Rope Found. The ferry-keeper gives one answer if the flag is set and another if not, leading to Solved or Unsolved.</p>
+<h2>Run the test</h2>
+<ol><li>Play the shed route to the end.</li><li>Restart and play the baker route.</li><li>Without reloading the page, play the shed route, restart, then play the baker route again.</li></ol>
+<h2>What a pass looks like</h2>
+<p>The shed route shows the flag-aware answer and ends Solved; the baker route shows the default answer and ends Unsolved. If the shed route reaches Unsolved, compare the flag name where it is set and where it is checked (Rope Found against RopeFound). If the baker route after a shed run ends Solved, the flag is not cleared on restart.</p>
+<h2>Try one change</h2>
+<p>Add a third choice, &#x27;Check the ferry timetable&#x27;, that sets nothing. It should end Unsolved, which also confirms the check reads the flag and not &#x27;any choice made&#x27;.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/write-a-branching-mystery-with-two-endings">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/write-a-branching-mystery-with-two-endings.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Draw your two touch zones before you draw the level | PlayDrop Creator Journal</title>
+  <meta name="description" content="On a tablet your thumbs cover part of the screen, so reserve their space first. Rotating mid-jump then shows whether the level and controls are tied to pixels.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-landscape-tablet-platformer/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-landscape-tablet-platformer/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Draw your two touch zones before you draw the level</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">On a tablet your thumbs cover part of the screen, so reserve their space first. Rotating mid-jump then shows whether the level and controls are tied to pixels.</p>
+<figure class="media"><img src="068-make-a-landscape-tablet-platformer.png" loading="lazy" alt="Diagram of a platformer with two thumb control zones, shown before and after rotating a tablet, with the avatar and controls still visible"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Landscape 1024 by 768 viewport. A move zone (left and right) and a jump zone each take the bottom 12% of the height, anchored to the bottom corners. Course above: three platforms and one 80 px gap, a 40 px avatar, a jump range of about 120 px (design value), an exit flag.</p>
+<h2>Run the test</h2>
+<ol><li>Mark the zones and confirm thumbs never cover the avatar, the gap or the flag.</li><li>Jump the gap in landscape.</li><li>Jump again, rotating to portrait while the avatar is in the air.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Both jumps land on the same platform. After rotation, avatar, platforms, flag and both zones are fully visible, with the zones back at the bottom corners. If a zone leaves the screen, anchor it to the bottom edge. If the arc changes, physics is using screen pixels instead of world units. Device emulation or a real tablet both work; note which.</p>
+<h2>Try one change</h2>
+<p>Instead of supporting portrait, pause and show a &#x27;rotate your device&#x27; message. Check that the avatar resumes with the same position and velocity.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-landscape-tablet-platformer">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-landscape-tablet-platformer.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

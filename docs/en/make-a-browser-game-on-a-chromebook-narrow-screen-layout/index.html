@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laying out a six-by-six maze for a narrow browser window | PlayDrop Creator Journal</title>
+  <meta name="description" content="A narrow browser window is a quick stand-in for a small laptop screen while you lay out a maze, though it is not a Chromebook. The question is how narrow it can get before the wall">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-browser-game-on-a-chromebook-narrow-screen-layout/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-browser-game-on-a-chromebook-narrow-screen-layout/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Laying out a six-by-six maze for a narrow browser window</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A narrow browser window is a quick stand-in for a small laptop screen while you lay out a maze, though it is not a Chromebook. The question is how narrow it can get before the walls stop reading clearly.</p>
+<figure class="media"><video controls playsinline preload="none" src="009-make-a-browser-game-on-a-chromebook.mp4"></video><figcaption>The screen recording shows the maze on a desktop browser at a narrow width.</figcaption></figure>
+<h2>What to build</h2>
+<p>Six-by-six grid, tiles 48 CSS pixels (a 288 by 288 board), walls 4 px thick in a colour clearly distinct from the floor, exit tile marked. Put any restart button above the board. Page margins are 16 px on each side.</p>
+<h2>Run the test</h2>
+<ol><li>Resize to 1280 by 720, 800 by 600, then 360 by 640. At each size note scrollbars and whether all 36 tiles show.</li><li>Narrow the width in 20 px steps below 320 and note where the board first clips or scrolls.</li><li>At each size, check that neighbouring walls remain distinguishable.</li></ol>
+<h2>What a pass looks like</h2>
+<p>At 320 px wide the board plus margins just fits, so clipping should begin just below that. If it clips earlier, a fixed-width element or a scrollbar is eating space. If tiles shrink under 48 px, the scaling rule is overriding your minimum. Record the narrowest width where every tile and wall is readable.</p>
+<h2>Try one change</h2>
+<p>Change the grid to eight by eight, a 384 px board. The same margins now need 416 px; decide whether to shrink tiles or allow scrolling, and write down which.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-browser-game-on-a-chromebook">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-browser-game-on-a-chromebook.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

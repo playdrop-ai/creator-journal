@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>縁を過ぎた直後のジャンプを許す猶予0.1秒の確かめ方 | PlayDrop Creator Journal</title>
+  <meta name="description" content="猶予時間の役目は、人の入力のわずかな遅れを吸収することで、遅すぎる入力まで救うことではありません。押す時刻を縁からの差で固定すれば、手の感覚に頼らず、通る入力と落ちる入力の境目を確かめられます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/build-a-one-button-timing-platformer/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/build-a-one-button-timing-platformer/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>縁を過ぎた直後のジャンプを許す猶予0.1秒の確かめ方</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">猶予時間の役目は、人の入力のわずかな遅れを吸収することで、遅すぎる入力まで救うことではありません。押す時刻を縁からの差で固定すれば、手の感覚に頼らず、通る入力と落ちる入力の境目を確かめられます。</p>
+<figure class="media"><video controls playsinline preload="none" src="013-build-a-one-button-timing-platformer.mp4"></video><figcaption>縁の手前で成功する例と、縁を離れた直後に猶予なし・ありで試した例です。</figcaption></figure>
+<h2>用意するもの</h2>
+<p>右へ一定速度で自動走行するキャラクターと、穴・トゲ・低い壁を各1つ並べたコースを作ります。入力はSpaceかタップの1ボタンだけです。猶予時間を設定値にして、縁を離れてからその時間内なら地面にいるものとしてジャンプを受け付けます。テスト用に、穴の縁を基準に押す時刻を指定して自動入力できる仕組みを入れます。</p>
+<h2>試す手順</h2>
+<ol><li>猶予をオフにして、穴の縁の0.05秒前と0.05秒後に押す自動入力を各10回流し、越えた回数を書き留める。</li><li>猶予を0.1秒にして、同じ2条件を各10回流す。</li><li>猶予0.1秒のまま、縁の0.25秒後に押す条件を10回流す。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>オフでは0.05秒前が10回とも越え、0.05秒後は落ちるのが期待です。0.1秒ではどちらも越え、0.25秒後は落ちれば合格です。0.25秒後でも越えるなら、猶予が長すぎるか、着地のたびに猶予タイマーを戻していない可能性があります。値を短くし、タイマーの更新箇所を見直してください。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>ジャンプした瞬間に猶予を使い切る処理を入れ、空中で連打しても二段ジャンプにならないことを確認します。そのうえで猶予を0.06秒と0.14秒に変え、自分のコースで甘さが最も目立つ値を探します。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/build-a-one-button-timing-platformer">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-one-button-timing-platformer.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

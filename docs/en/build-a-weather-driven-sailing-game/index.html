@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sailing upwind: show heading and speed, then test the tack | PlayDrop Creator Journal</title>
+  <meta name="description" content="A boat cannot sail straight at the wind, so a finish dead upwind needs a zigzag. Show heading and speed side by side, or a stalled boat looks like a bug.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/build-a-weather-driven-sailing-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/build-a-weather-driven-sailing-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Sailing upwind: show heading and speed, then test the tack</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A boat cannot sail straight at the wind, so a finish dead upwind needs a zigzag. Show heading and speed side by side, or a stalled boat looks like a bug.</p>
+<figure class="media"><img src="002-build-a-weather-driven-sailing-game.png" loading="lazy" alt="Illustrated example: Sailing upwind: show heading and speed, then test the tack"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Wind from the north (0°). No drive within 45° of the wind; at 50° off the wind, speed is 3 units per second (a design value). Boat at (0,0), buoy at (0,100), finish radius 5. The HUD shows heading and speed, plus &#x27;In the no-go zone&#x27; whenever speed is 0 inside the cone.</p>
+<h2>Run the test</h2>
+<ol><li>Hold heading 0° for five seconds and read the HUD.</li><li>Script heading 50° for 77.8 units of path, then heading 310° for 77.8 units.</li><li>Check whether the finish triggers and how long it took.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Heading 0° gives speed 0 and the no-go message. Each tack leg gains about 50 north and about 60 sideways, the drift cancels, and the boat ends near (0,100) in roughly 52 seconds, inside a 90-second limit. If the boat stalls on a leg, the cone test is catching 50°; if it ends far off course, check that headings are measured from north.</p>
+<h2>Try one change</h2>
+<p>Make the wind come from 15° and rerun. The cone turns with it: heading 0° is 15° off and still stalls, heading 80° is 65° off and drives. Rederive the tack headings as 65° and 325°.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/build-a-weather-driven-sailing-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-weather-driven-sailing-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

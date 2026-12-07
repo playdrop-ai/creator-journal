@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>鐘を取り戻す二つの道：どちらを先に終えても報酬は一度だけ | PlayDrop Creator Journal</title>
+  <meta name="description" content="目的が二通りあるクエストでは、二つ目の道を終えたときに完了処理が再び走り、報酬が二重に出る不具合が起こりやすくなります。報酬済みの印を持たせて、これを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/create-a-quest-log-with-alternate-objectives/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/create-a-quest-log-with-alternate-objectives/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>鐘を取り戻す二つの道：どちらを先に終えても報酬は一度だけ</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">目的が二通りあるクエストでは、二つ目の道を終えたときに完了処理が再び走り、報酬が二重に出る不具合が起こりやすくなります。報酬済みの印を持たせて、これを確かめます。</p>
+<figure class="media"><img src="072-create-a-quest-log-with-alternate-objectives.png" loading="lazy" alt="鐘を取り戻すクエストが、交渉と探索の二つのルートに分かれ、どちらを先に終えても報酬が一度だけ出ることを示す図"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>鐘のクエストを1つ作ります。目的は、商人にお守りを渡して鐘を受け取るか、洞窟で鐘を見つけるかのどちらかです。クエストログに両方を表示し、完了すると50コインを与えます。所持コインは最初0です。</p>
+<h2>試す手順</h2>
+<ol><li>交易の道で鐘を受け取り、ログの完了表示とコインを見る。</li><li>最初からやり直し、洞窟の道で鐘を見つけ、続けて商人でも鐘を受け取る。</li><li>どちらの順でも、ログの完了表示が1回だけか確かめる。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>最初の道でログが完了になりコインが50、2番目の道を試した後もコインが50のままなら合格です。100に増えるなら完了の処理が2回走っているので、報酬済みの印を立て、印があれば報酬を飛ばします。完了にならないなら、鐘の入手が完了のきっかけになっているかを確かめます。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>片方の道を終えたあとに、もう一方の目的をログでどう見せるかを決めます。灰色の「達成済み」にして、プレイヤーが迷わないかを誰かに見てもらいます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/create-a-quest-log-with-alternate-objectives">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/create-a-quest-log-with-alternate-objectives.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

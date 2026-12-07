@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>貯水池と三軒の家：配管を外したとき、止まる家だけを表示する | PlayDrop Creator Journal</title>
+  <meta name="description" content="外した配管の隣の家だけを断水にすると、先にある家の状態を取り違えます。変更のたびに貯水池から到達できるかを調べ直す設計を、分岐する配管で確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-city-building-water-network/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-city-building-water-network/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>貯水池と三軒の家：配管を外したとき、止まる家だけを表示する</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">外した配管の隣の家だけを断水にすると、先にある家の状態を取り違えます。変更のたびに貯水池から到達できるかを調べ直す設計を、分岐する配管で確かめます。</p>
+<figure class="media"><img src="056-make-a-city-building-water-network.png" loading="lazy" alt="考え方を示す図: 貯水池と三軒の家：配管を外したとき、止まる家だけを表示する"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>6×6のマス目に、貯水池R、分岐点J、家A、B、Cを置きます。配管はR-J、J-A、J-B、J-Cの4本です。隣り合う2マスをタップすると配管が1本置かれ、Rまで配管がつながる家だけを青、そうでない家を灰色にします。配管を1本選んで外すボタンも付けます。</p>
+<h2>試す手順</h2>
+<ol><li>4本をつないで、3軒とも青になることを確かめる。</li><li>R-Jを外して、A、B、Cが灰色になり、その名前が一覧に出るかを見る。</li><li>R-Jを戻し、J-Bだけを外して、Bだけが灰色になるかを見る。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>R-Jを外すとA、B、Cの3軒、J-Bを外すとBだけが灰色になれば合格です。行き止まりの配管の隣で家が青のままなら、外した配管の周辺ではなく、変更のたびにRから到達判定をやり直します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>RとAを直接つなぐ配管を足して、R-Jを外してもAだけが青のままかを確認します。迂回路があると、距離ではなく経路の有無で決まることを確かめられます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-city-building-water-network">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-city-building-water-network.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

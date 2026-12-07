@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doorway clearance in a 3D obstacle course: test it from the player camera | PlayDrop Creator Journal</title>
+  <meta name="description" content="A doorway that looks wide from the camera can still snag a collider. Write the dimensions into the brief, build them exactly, then walk through at known offsets.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/turn-a-text-idea-into-a-3d-obstacle-course/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/turn-a-text-idea-into-a-3d-obstacle-course/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Doorway clearance in a 3D obstacle course: test it from the player camera</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A doorway that looks wide from the camera can still snag a collider. Write the dimensions into the brief, build them exactly, then walk through at known offsets.</p>
+<figure class="media"><img src="051-turn-a-text-idea-into-a-3d-obstacle-course.png" loading="lazy" alt="Two camera views of the same original 3D corridor. The doorway looks wider in the higher camera view while the off-center player still stops."><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Brief: third-person camera 4 m behind and 2 m above a 1 m wide capsule, a 3 m wide corridor with one turn, a 1.5 m doorway, a finish pad, arrow keys. The doorway leaves 0.25 m of clearance on each side.</p>
+<h2>Run the test</h2>
+<ol><li>Look at the first turn from the player camera; the corner should be visible before you reach it.</li><li>Walk through the doorway centred, then 0.2 m off centre, then 0.3 m off centre.</li><li>Widen the doorway to 2 m and repeat the 0.3 m run.</li></ol>
+<h2>What a pass looks like</h2>
+<p>The centred and 0.2 m runs pass. The 0.3 m run catches the frame, since it needs 0.3 m and only 0.25 m exists. At 2 m, with 0.5 m each side, all three pass. If the centred run snags, the collider is wider than the visible body; fix that before widening. If a wall hides the corner, raise or pull back the camera.</p>
+<h2>Try one change</h2>
+<p>Make the character 1.2 m wide. The 1.5 m doorway then leaves 0.15 m per side; predict which offsets pass, then test.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/turn-a-text-idea-into-a-3d-obstacle-course">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/turn-a-text-idea-into-a-3d-obstacle-course.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

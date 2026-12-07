@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>地図担当と操作担当を別端末に分ける協力迷路：片方だけで解けないか確かめる | PlayDrop Creator Journal</title>
+  <meta name="description" content="端末を2つに分けても、壁にぶつかる反応から壁の位置が分かってしまうと、地図担当は不要になります。片方の画面を隠して解けないことを確認し、情報の漏れを探します。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/build-a-two-device-cooperative-maze/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/build-a-two-device-cooperative-maze/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>地図担当と操作担当を別端末に分ける協力迷路：片方だけで解けないか確かめる</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">端末を2つに分けても、壁にぶつかる反応から壁の位置が分かってしまうと、地図担当は不要になります。片方の画面を隠して解けないことを確認し、情報の漏れを探します。</p>
+<figure class="media"><img src="053-build-a-two-device-cooperative-maze.png" loading="lazy" alt="考え方を示す図: 地図担当と操作担当を別端末に分ける協力迷路：片方だけで解けないか確かめる"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>7×7のマス目の迷路を作ります。開始は左上、出口は右下で、最短手数が12手より長くなるよう壁を置きます。端末Aは地図と現在位置だけ、端末Bは大きな上下左右ボタン4つだけを表示します。移動の判定は壁データを持つ側で行い、結果の位置を両端末へ返します。</p>
+<h2>試す手順</h2>
+<ol><li>両方の画面を見て、Aの人が方向を伝え、Bの人が押して出口まで行く。壁を通り抜けないことも確かめる。</li><li>Aの画面を隠して、Bだけでボタンを30回まで押し、出口を目指す。</li><li>Bの画面を隠して、Aだけで出口へ進めるか試す。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>2人でゴールでき、Bだけでも、Aだけでも、30回では出口に着かなければ合格です。Bだけで着くなら、壁にぶつかる表示や音が壁の位置を教えているので、反応を弱めるか、誤操作に回数制限を付けます。Bの画面に壁が見えているなら、消します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>壁にぶつかった回数を共有の上限3回にして、2人の会話が増えるかを比べます。上限に達したら、迷路を最初からやり直す設計にします。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/build-a-two-device-cooperative-maze">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-two-device-cooperative-maze.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

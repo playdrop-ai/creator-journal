@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.700 --> 00:00:01.973
+We work on PlayDrop.
+
+00:00:01.973 --> 00:00:04.646
+This browser exercise is a matching board.
+
+00:00:04.646 --> 00:00:08.655
+The example uses six original pictures and symbol-coded labels.
+
+00:00:08.655 --> 00:00:16.292
+When the board shuffles, we can check what happens to a wrong pair and whether the board keeps the matches already made.
+
+00:00:22.700 --> 00:00:26.124
+First look at each picture with its label underneath.
+
+00:00:26.124 --> 00:00:29.936
+The apple, fish and sun have different sequences of shapes.
+
+00:00:29.936 --> 00:00:33.619
+When I start, the labels slide down into a shuffled tray.
+
+00:00:33.619 --> 00:00:39.176
+You can use the same mechanics with ordinary vocabulary and a short word on each card.
+
+00:00:44.700 --> 00:00:47.774
+I select the apple label and then the apple picture.
+
+00:00:47.774 --> 00:00:51.498
+The label snaps back under the apple and the pair gets a check.
+
+00:00:51.498 --> 00:00:56.641
+That gives us something already solved to protect when we intentionally make a mistake.
+
+00:01:03.700 --> 00:01:06.955
+Now I choose the sun label and put it on the fish.
+
+00:01:06.955 --> 00:01:09.559
+The two cards shake and a cross appears.
+
+00:01:09.559 --> 00:01:11.252
+I repeat the same pairing.
+
+00:01:11.252 --> 00:01:17.242
+The apple remains matched after each try, so one wrong pick does not erase the earlier work.
+
+00:01:25.700 --> 00:01:30.655
+A cross tells you the match is wrong, but it does not explain which label helps.
+
+00:01:30.655 --> 00:01:32.885
+The exercise offers a review button.
+
+00:01:32.885 --> 00:01:38.087
+I hold the eye icon and dotted lines connect the remaining labels to their pictures.
+
+00:01:38.087 --> 00:01:44.033
+A text-based quiz could do the same by displaying a word or a short definition after a mismatch.
+
+00:01:48.700 --> 00:01:50.863
+I continue without starting over.
+
+00:01:50.863 --> 00:01:56.499
+The board still keeps the apple pair, and each correct label slides up to its picture.
+
+00:01:56.499 --> 00:01:59.186
+When the last pair locks, the round ends.
+
+00:01:59.186 --> 00:02:06.068
+Now we know what one correct match, two repeated mistakes, help and completion look like in the same run.
+
+00:02:11.700 --> 00:02:18.273
+When you build your version, first make one correct match, then repeat an incorrect match with the same cards.
+
+00:02:18.273 --> 00:02:20.783
+Check that earlier progress stays visible.
+
+00:02:20.783 --> 00:02:23.890
+Give learners a way to see the correct relationship.
+
+00:02:23.890 --> 00:02:26.639
+The written walkthrough is in the description.

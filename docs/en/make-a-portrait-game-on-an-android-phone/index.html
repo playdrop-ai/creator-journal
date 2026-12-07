@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portrait catch game: keep score and basket through a rotation | PlayDrop Creator Journal</title>
+  <meta name="description" content="Rotation should change how the round looks, not what is happening in it. Store game state apart from layout, then check score, lives and basket after turning the screen and turning">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-portrait-game-on-an-android-phone/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-portrait-game-on-an-android-phone/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Portrait catch game: keep score and basket through a rotation</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Rotation should change how the round looks, not what is happening in it. Store game state apart from layout, then check score, lives and basket after turning the screen and turning it back.</p>
+<figure class="media"><img src="035-make-a-portrait-game-on-an-android-phone.png" loading="lazy" alt="portrait and landscape phone diagrams of a basket catch game with the thumb reach area shaded"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Portrait canvas about 360 by 640. A 72 px basket near the bottom is dragged by one thumb in the bottom quarter. One shape falls per second. A catch scores 1, a miss costs one of three lives, zero lives ends the round. Store basket x as 0 to 1 of canvas width.</p>
+<h2>Run the test</h2>
+<ol><li>Catch two shapes and miss one: score 2, lives 2.</li><li>While a shape is falling, rotate to landscape and back.</li><li>Log score, lives, basket x and the falling shape&#x27;s position before and after.</li><li>Drag the basket to both edges.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Score 2 and lives 2 survive, the basket stays inside the canvas, and the shape keeps falling from where it was. If the score resets, it lives in layout code. If the basket is off-screen, it was stored in pixels; use the 0 to 1 value and clamp it. Browser device emulation can stand in for rotation, so note which method you used.</p>
+<h2>Try one change</h2>
+<p>Rotate while a finger is held on the drag zone. Handle the cancelled touch so the basket does not stay stuck at the last drag position.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-portrait-game-on-an-android-phone">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-portrait-game-on-an-android-phone.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>最後のせりふだけで結末を決めない：信頼度で分かれるノベルゲーム | PlayDrop Creator Journal</title>
+  <meta name="description" content="最後の選択肢だけで結末を決めると、それまでの選択が意味を失います。「信頼度」を別の数値として持ち、同じ最後の選択でも結末が変わることを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-visual-novel-with-relationship-choices/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-visual-novel-with-relationship-choices/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>最後のせりふだけで結末を決めない：信頼度で分かれるノベルゲーム</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">最後の選択肢だけで結末を決めると、それまでの選択が意味を失います。「信頼度」を別の数値として持ち、同じ最後の選択でも結末が変わることを確かめます。</p>
+<figure class="media"><img src="019-make-a-visual-novel-with-relationship-choices.png" loading="lazy" alt="選択が信頼度を変え、同じ最後のせりふでも別の場面になる流れを示した図。"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>安全と正直の二つを大事にする登場人物、3つの場面、2つの結末を作ります。場面1と2は各2択で、正直を選ぶと信頼度+1、安全を優先して隠すと-1とし、信頼度は0から始めます。場面3の最後の選択肢「あなたを信じている」は共通にして、信頼度が2以上なら結末A、未満なら結末Bにします。</p>
+<h2>試す手順</h2>
+<ol><li>場面1と2で正直を選び、信頼度2の状態で最後の選択肢を選ぶ。</li><li>最初からやり直し、場面1と2で安全を選び、信頼度-2の状態で同じ選択肢を選ぶ。</li><li>場面1だけ正直、場面2だけ安全にして信頼度0の状態でも、同じ選択肢を選ぶ。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>1回目が結末A、2回目と3回目が結末Bなら合格です。3回とも同じ結末なら、結末が最後の答えだけで決まっているので、場面3の分岐条件を「信頼度が2以上」に直します。信頼度が動かないときは、各選択で値が加減されているかをログで確かめます。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>しきい値を0に下げて、どの道筋が結末Aになるかを表にします。極端な道筋しか差が出ないなら、場面を足して信頼度の幅を広げます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-visual-novel-with-relationship-choices">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-visual-novel-with-relationship-choices.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

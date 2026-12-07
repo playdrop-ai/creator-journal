@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fotomission: Punkte nach Abstand zur Bildmitte und die Grenze erklären | PlayDrop Creator Journal</title>
+  <meta name="description" content="Eine Punkteregel überzeugt nur, wenn Spielende sie am Ergebnis ablesen können. Fotografieren Sie dasselbe Motiv mittig und am Rand und zeigen Sie jeweils Punkte und Grund.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/build-a-photography-exploration-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/build-a-photography-exploration-game/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Fotomission: Punkte nach Abstand zur Bildmitte und die Grenze erklären</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Eine Punkteregel überzeugt nur, wenn Spielende sie am Ergebnis ablesen können. Fotografieren Sie dasselbe Motiv mittig und am Rand und zeigen Sie jeweils Punkte und Grund.</p>
+<figure class="media"><img src="062-build-a-photography-exploration-game.png" loading="lazy" alt="Dasselbe Leuchtturmmotiv erhält in der Browserübung am Rand 38 und in der Mitte 100 Punkte."><figcaption>Schematisches Beispiel</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Drei erfundene Wahrzeichen (Leuchtturm, Brücke, Turm), ein Bildrahmen mit Mitte und ein Auslöser. Punkte nach dem Abstand zwischen Wahrzeichen-Mitte und Rahmenmitte: 100 in der Mitte, linear fallend auf 0 bei 30 Prozent der Bildschirmbreite.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Platzieren Sie die Wahrzeichen und lassen Sie den Auslöser das Wahrzeichen im Rahmen erfassen.</li><li>Berechnen Sie Punkte = 100 × (1 − Abstand / 30 Prozent der Breite), nach unten auf 0 begrenzt.</li><li>Fotografieren Sie den Leuchtturm einmal mittig und einmal 15 Prozent daneben.</li><li>Zeigen Sie nach jedem Foto Punkte und Grund an.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>Soll: 100 mittig, 50 bei 15 Prozent, 0 bei 30 Prozent, nie negativ. Eine Zeile wie „Leuchtturm 15 Prozent neben der Mitte: 50 von 100 Punkten“ erklärt es. Sind beide Werte gleich, messen Sie nicht von der Mitte des Wahrzeichens.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Prüfen Sie 30 und 45 Prozent und ändern Sie die Fensterbreite. Die Grenze muss in Prozent der Breite gelten, nicht in festen Pixeln. Blenden Sie den Grenzkreis kurz ein.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/build-a-photography-exploration-game">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-photography-exploration-game.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

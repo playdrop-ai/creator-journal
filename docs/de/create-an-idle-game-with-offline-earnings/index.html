@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Idle-Spiel: Offline-Belohnung nach 5 Minuten oder einer ganzen Nacht | PlayDrop Creator Journal</title>
+  <meta name="description" content="Der Rückkehr-Bildschirm muss drei Zahlen trennen: vergangene Zeit, angerechnete Zeit und Münzen. Dann sieht niemand die Kappung als Verlust.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/create-an-idle-game-with-offline-earnings/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/create-an-idle-game-with-offline-earnings/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Idle-Spiel: Offline-Belohnung nach 5 Minuten oder einer ganzen Nacht</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Der Rückkehr-Bildschirm muss drei Zahlen trennen: vergangene Zeit, angerechnete Zeit und Münzen. Dann sieht niemand die Kappung als Verlust.</p>
+<figure class="media"><img src="042-create-an-idle-game-with-offline-earnings.png" loading="lazy" alt="Diagramm zu Offline-Belohnungen in einem Idle-Spiel: kurze und lange Abwesenheit im Vergleich mit der Belohnungsgrenze und der Berechnung der vergangenen Zeit"><figcaption>Schematisches Beispiel</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Ein Münzzähler, 2 Münzen pro Sekunde, Offline-Grenze 60 Minuten, ein Feld „Minuten abwesend“ zum Testen ohne Warten und ein Rückkehr-Bildschirm.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Berechnen Sie die angerechnete Zeit als Minimum aus Abwesenheit und 60 Minuten und multiplizieren Sie erst danach mit der Rate.</li><li>Zeigen Sie drei Zeilen: Abwesend, Angerechnet, Münzen.</li><li>Testen Sie 5, 30, 60 und 90 Minuten sowie eine ganze Nacht mit 480 Minuten.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>Soll-Werte: 5 Minuten ergeben 600, 30 ergeben 3.600, 60 ergeben 7.200, 90 ergeben 7.200 und 480 ergeben 7.200 Münzen. Zahlt 90 Minuten 10.800, wird die Grenze nach der Multiplikation angewendet.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Heben Sie die Grenze auf 120 Minuten an: 90 Minuten sollten nun 10.800 zahlen. Prüfen Sie außerdem eine zurückgestellte Systemuhr, die negative Abwesenheit liefert, und begrenzen Sie sie auf 0.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/create-an-idle-game-with-offline-earnings">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/create-an-idle-game-with-offline-earnings.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

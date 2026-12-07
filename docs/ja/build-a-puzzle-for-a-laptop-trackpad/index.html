@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ドラッグなしで解ける3×3パズル：トラックパッドで選ぶ・置くの2クリック | PlayDrop Creator Journal</title>
+  <meta name="description" content="ボタンを押し続けながら指を動かす操作は、トラックパッドでは疲れやすい部分です。1回目で選び、2回目で入れ替える設計にして、ボタンを押し続けなくても最後まで解けるかを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/build-a-puzzle-for-a-laptop-trackpad/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/build-a-puzzle-for-a-laptop-trackpad/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>ドラッグなしで解ける3×3パズル：トラックパッドで選ぶ・置くの2クリック</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">ボタンを押し続けながら指を動かす操作は、トラックパッドでは疲れやすい部分です。1回目で選び、2回目で入れ替える設計にして、ボタンを押し続けなくても最後まで解けるかを確かめます。</p>
+<figure class="media"><img src="052-build-a-puzzle-for-a-laptop-trackpad.png" loading="lazy" alt="考え方を示す図: ドラッグなしで解ける3×3パズル：トラックパッドで選ぶ・置くの2クリック"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>3×3の盤面に9枚のタイル（幅80ピクセル以上）を置き、選択の強調表示と手数カウンタを付けます。初期配置は、完成形の1 2 3 / 4 5 6 / 7 8 9から、1と2、8と9の2組を入れ替えた状態にします。ドラッグ操作は任意の追加機能です。</p>
+<h2>試す手順</h2>
+<ol><li>左上の2をクリックして選び、その右の1をクリックして入れ替える。</li><li>下段の9と8も同じ手順で入れ替え、Solvedの表示と手数を見る。</li><li>同じタイルを2回クリックして、選択が解除されることを確かめる。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>手数は2で、入れ替えのたびに1ずつ増え、最後にだけSolvedが出れば合格です。同じタイルのクリックで入れ替えが起きるなら、解除にします。Solvedが早く出るなら、直前の入れ替えだけでなく全タイルの位置を比べます。ドラッグ後に選択が残るなら、離したときに選択を消します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>タイルの幅を56ピクセルに小さくして、隣のタイルを誤って選ぶ回数を自分で数えて比べます。数えた回数は、あなたの環境の記録です。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/build-a-puzzle-for-a-laptop-trackpad">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-puzzle-for-a-laptop-trackpad.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

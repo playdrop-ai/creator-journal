@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One ball, three paddle zones: which rebound should the next brick use? | PlayDrop Creator Journal</title>
+  <meta name="description" content="Split the paddle into zones and drop the same ball on each. If the three rebounds do not land in three different places, the zones are decoration.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-brick-breaker-with-aimed-rebounds/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-brick-breaker-with-aimed-rebounds/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>One ball, three paddle zones: which rebound should the next brick use?</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">Split the paddle into zones and drop the same ball on each. If the three rebounds do not land in three different places, the zones are decoration.</p>
+<figure class="media"><video controls playsinline preload="none" src="065-make-a-brick-breaker-with-aimed-rebounds.mp4"></video><figcaption>In der Aufnahme kommt der Ball bei allen drei Versuchen aus derselben Ausgangsposition.</figcaption></figure>
+<h2>What to build</h2>
+<p>Playfield 600 px wide. Paddle 120 px wide spanning x 240 to 360, top at y=560, in three 40 px zones. Left sends the ball up-left at 45°, centre straight up, right up-right at 45°, at constant 300 px per second. Mark where the ball crosses y=360.</p>
+<h2>Run the test</h2>
+<ol><li>Drop the ball straight down onto x=260, the left zone&#x27;s centre.</li><li>Repeat at x=300 and x=340.</li><li>Check the ball&#x27;s speed after each bounce.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Marks appear at x=60, 300 and 540, and speed stays 300. If two marks overlap, the zone boundaries or angle table are wrong. If the ball sticks, lift it above the paddle after each bounce.</p>
+<h2>Try one change</h2>
+<p>Replace the zones with one continuous rule: angle equals 45° times offset from centre divided by 60 px. Compare hits at x=279 and x=281; zones jump from 45° to straight up, the continuous rule barely moves. Choose by what your brick layout needs.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-brick-breaker-with-aimed-rebounds">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-brick-breaker-with-aimed-rebounds.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

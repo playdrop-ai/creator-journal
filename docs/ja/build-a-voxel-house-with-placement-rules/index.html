@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ボクセルの家の配置ルール：空中への配置と土台の撤去を別々に確かめる | PlayDrop Creator Journal</title>
+  <meta name="description" content="配置時にルールを守っていても、撤去で崩れることがあります。置く操作と外す操作を別々に試し、浮いたブロックが残らないことを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/build-a-voxel-house-with-placement-rules/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/build-a-voxel-house-with-placement-rules/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>ボクセルの家の配置ルール：空中への配置と土台の撤去を別々に確かめる</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">配置時にルールを守っていても、撤去で崩れることがあります。置く操作と外す操作を別々に試し、浮いたブロックが残らないことを確かめます。</p>
+<figure class="media"><img src="081-build-a-voxel-house-with-placement-rules.png" loading="lazy" alt="考え方を示す図: ボクセルの家の配置ルール：空中への配置と土台の撤去を別々に確かめる"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>5×5のグリッドに、自作の4種類のブロックを置けるようにします。ブロックは地面の段か、真下に別のブロックがあるマスにだけ置けます。置く入力と外す入力を用意し、拒否したときは短いメッセージを出します。</p>
+<h2>試す手順</h2>
+<ol><li>マス(3,3)に1段目、2段目、3段目を積み、すべて置けることを確かめる。</li><li>隣のマス(4,3)の2段目に、1段目が空のまま置こうとして、拒否とメッセージを確かめる。</li><li>(3,3)の1段目を外し、2段目と3段目がどうなるかを見る。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>空中への配置が拒否され、1段目を外すと上の2個も消えて、浮くブロックが0になれば合格です。ルールから数えると、撤去は合計3個、浮遊は0個です。1個だけ消えて残りが浮くなら、同じ列を下から上へ走査し、支えのないブロックを連鎖して取り除きます。隣の列のブロックが巻き込まれないかも見ます。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>上のブロックを消す代わりに落とす設計に変えて、落ちた先に既にあるブロックとの扱いを決めます。どちらの設計がルールを説明しやすいかを比べます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/build-a-voxel-house-with-placement-rules">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-voxel-house-with-placement-rules.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

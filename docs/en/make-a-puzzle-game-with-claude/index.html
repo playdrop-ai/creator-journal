@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One winning move, one illegal move: a first test for a Claude-built puzzle | PlayDrop Creator Journal</title>
+  <meta name="description" content="When Claude builds a puzzle, check one winning sequence and one illegal move before asking for a second rule. If both pass, a later rule can be blamed fairly when something breaks.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/make-a-puzzle-game-with-claude/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/make-a-puzzle-game-with-claude/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>One winning move, one illegal move: a first test for a Claude-built puzzle</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">When Claude builds a puzzle, check one winning sequence and one illegal move before asking for a second rule. If both pass, a later rule can be blamed fairly when something breaks.</p>
+<figure class="media"><img src="004-make-a-puzzle-game-with-claude.png" loading="lazy" alt="Illustrated example: One winning move, one illegal move: a first test for a Claude-built puzzle"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Prompt: &#x27;Make a three-by-three grid, columns A to C, rows 1 to 3 from the top. A token starts on A3, a wall sits on B2, a star on C1. Each arrow-button tap moves the token one square. It never enters the wall. Reaching the star shows You win. Add nothing else.&#x27; Ask for a move counter.</p>
+<h2>Run the test</h2>
+<ol><li>Read the reply and confirm it adds no extra mechanics.</li><li>Play Up, Up, Right, Right and watch for You win.</li><li>Restart, press Up to reach A2, then press Right into the wall.</li><li>At A2, press Left.</li></ol>
+<h2>What a pass looks like</h2>
+<p>The token reaches C1 after move four and You win appears. The wall move leaves the token on A2 and the counter at 1; Left at the edge does the same, with no wrapping. If the token enters the wall or the counter rises, reply &#x27;A blocked move changes nothing and does not count&#x27;, then repeat the checks. Generated builds differ between runs.</p>
+<h2>Try one change</h2>
+<p>Request one second rule, such as a second wall on C2, and rerun both checks before accepting it.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/make-a-puzzle-game-with-claude">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-puzzle-game-with-claude.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

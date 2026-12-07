@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lieferengpass sichtbar machen: Mühle, Bäckerei und die Warteschlange | PlayDrop Creator Journal</title>
+  <meta name="description" content="Eine Summe wie „Lieferungen gesamt“ verbirgt, wo es hängt. Zeigt jede Station ihren eigenen Bestand, erkennen Spielende den Engpass ohne Erklärung.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/design-a-supply-chain-puzzle-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/design-a-supply-chain-puzzle-game/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Lieferengpass sichtbar machen: Mühle, Bäckerei und die Warteschlange</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Eine Summe wie „Lieferungen gesamt“ verbirgt, wo es hängt. Zeigt jede Station ihren eigenen Bestand, erkennen Spielende den Engpass ohne Erklärung.</p>
+<figure class="media"><img src="036-design-a-supply-chain-puzzle-game.png" loading="lazy" alt="Zwei Browseraufnahmen zeigen eine Lieferkette mit Getreidelager, Mühle und Bäckerei. Nach dem Verlangsamen stauen sich zwei Einheiten Getreide an der Mühle."><figcaption>Schematisches Beispiel</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Getreidelager, Mühle und Bäckerei in einer Reihe, verbunden durch Förderbänder, dazu ein Rundenzähler. Jede Station bewegt pro Runde 1 Teil. Soll-Wert: erstes Brot in Runde 3.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Spielen Sie sechs Runden mit normaler Mühle und prüfen Sie das erste Brot in Runde 3.</li><li>Fügen Sie „Mühle bremsen“ hinzu, das eine Charge um eine Runde verzögert. Steht die Bäckerei still, zeigen Sie „Wartet auf Mehl“.</li><li>Zeigen Sie neben jeder Station den Bestand und spielen Sie sechs Runden mit einer Bremsung.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>Soll-Verlauf bei einer Bremsung: Das erste Brot kommt erst in Runde 4, Mehl- und Brotzähler stehen zwischenzeitlich, und Getreide wartet an der Mühle. Die Bäckerei ist nur leer, weil ihr Eingang leer ist; der früheste Verzug liegt an der Mühle. Eine reine Gesamtsumme würde die Suche falsch lenken.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Verzögern Sie stattdessen das Band zwischen Mühle und Bäckerei. Die Warteschlange sollte nun vor der Bäckerei stehen. So prüfen Sie, ob die Anzeige den Ort des Engpasses wirklich zeigt.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/design-a-supply-chain-puzzle-game">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/design-a-supply-chain-puzzle-game.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

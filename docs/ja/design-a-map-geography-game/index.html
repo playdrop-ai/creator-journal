@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>地名を隠した架空の島の地図クイズ：外したときのヒントを作る | PlayDrop Creator Journal</title>
+  <meta name="description" content="ヒントが地名を教えてしまうと、地図から推理する楽しさがなくなります。外したあとに目印だけを見せ、ラベルをすべて隠しても遊べるかを確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/design-a-map-geography-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/design-a-map-geography-game/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>地名を隠した架空の島の地図クイズ：外したときのヒントを作る</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">ヒントが地名を教えてしまうと、地図から推理する楽しさがなくなります。外したあとに目印だけを見せ、ラベルをすべて隠しても遊べるかを確かめます。</p>
+<figure class="media"><img src="073-design-a-map-geography-game.png" loading="lazy" alt="地名を隠した架空の島々の地図と、外れた後に表示される目印ヒントの図解。"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>自作の4つの島（ヒバリ島、カワセミ島、ツバメ島、モズ島）を描きます。島の名前を1問ずつ出し、正しい島をクリックしたら1点です。ツバメ島を外した場合は、「北の海岸に灯台がある」というヒントを出し、名前は出しません。</p>
+<h2>試す手順</h2>
+<ol><li>4問を順に出し、正しい島のクリックで1点入ることと、別の島では入らないことを確かめる。</li><li>ツバメ島を意図的に外し、ヒントに島の名前が含まれていないかを読む。</li><li>ラベルをすべて隠して、4問を最後まで遊ぶ。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>正解で1点、外した場合は名前を含まないヒントが出て、ラベルなしで形とヒントだけで4問を終えられれば合格です。別の島で得点するなら、当たり判定の範囲を直します。ヒントに名前や、その一部が入るなら書き換えます。島が似て見分けられないなら、海岸線を変えます。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>同じ問題を2回外したら、2つ目のヒントとして他の島との位置関係を出します。「モズ島の東」のような言い方で、答えが決まってしまわないかを確認します。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/design-a-map-geography-game">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/design-a-map-geography-game.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

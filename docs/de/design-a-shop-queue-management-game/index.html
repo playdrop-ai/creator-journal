@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warteschlange im Laden: sechs Kunden, zwei Kassen und ein Warnsymbol | PlayDrop Creator Journal</title>
+  <meta name="description" content="Ein Vergleich ist nur fair, wenn beide Läufe dieselben Kunden haben. Rechnet man die Zeiten nach, wird zudem klar, was ein Warnsymbol anzeigt und was nicht.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/design-a-shop-queue-management-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/design-a-shop-queue-management-game/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Warteschlange im Laden: sechs Kunden, zwei Kassen und ein Warnsymbol</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Ein Vergleich ist nur fair, wenn beide Läufe dieselben Kunden haben. Rechnet man die Zeiten nach, wird zudem klar, was ein Warnsymbol anzeigt und was nicht.</p>
+<figure class="media"><video controls playsinline preload="none" src="100-design-a-shop-queue-management-game.mp4"><track kind="captions" srclang="de" label="Deutsche Untertitel" src="100-design-a-shop-queue-management-game.vtt" default></video><figcaption>Aufnahme aus dem Browser</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Sechs Kunden im Abstand von 2 Sekunden, je 4 Sekunden Bedienung, keine Zufallswerte. Als wartend gilt, wer noch nicht an der Kasse ist. Das Warnsymbol erscheint ab drei Wartenden und bleibt eine Sekunde stehen.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Lassen Sie alle sechs an einer Kasse bedienen und zeigen Sie die Wartezeit je Kunde.</li><li>Zeigen Sie das Warnsymbol bei drei Wartenden. Flackert es, halten Sie es eine Sekunde.</li><li>Fügen Sie eine zweite Kasse hinzu und lassen Sie dieselben sechs erneut laufen.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>Rechnerisch warten die Kunden 0, 2, 4, 6, 8 und 10 Sekunden. Das Symbol erscheint etwa zwischen Sekunde 10 und 12. Mit zwei Kassen sinkt die längste Wartezeit auf 0 Sekunden, und das Symbol bleibt aus. Weichen die Läufe voneinander ab, entfernen Sie den Zufall.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Lassen Sie die Kunden nur alle 3 Sekunden kommen. Die Wartezeiten wachsen von 0 auf 5 Sekunden, doch höchstens zwei warten gleichzeitig, das Symbol erscheint nie. Zeigen Sie deshalb zusätzlich die längste Wartezeit.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/design-a-shop-queue-management-game">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/design-a-shop-queue-management-game.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

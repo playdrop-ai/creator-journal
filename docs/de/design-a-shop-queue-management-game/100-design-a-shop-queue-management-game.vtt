@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.700 --> 00:00:02.286
+Wir arbeiten an PlayDrop.
+
+00:00:02.286 --> 00:00:09.644
+In dieser spielbaren Übung vergleichen wir eine Warteschlange mit einer Kasse und dieselbe Schlange mit zwei Kassen.
+
+00:00:09.644 --> 00:00:11.484
+Hier siehst du sechs Figuren.
+
+00:00:11.484 --> 00:00:14.909
+Ihre Bedienzeiten bleiben für beide Durchläufe gleich.
+
+00:00:20.700 --> 00:00:23.496
+Speichere für jede Figur eine Bedienzeit.
+
+00:00:23.496 --> 00:00:27.316
+Die nächste Person geht zur Kasse, die zuerst frei wird.
+
+00:00:27.316 --> 00:00:32.022
+In der Übung starten beide Varianten mit den gleichen sechs Personen.
+
+00:00:32.022 --> 00:00:39.183
+Sonst ließe sich der Unterschied in der Wartezeit nicht eindeutig auf die zusätzliche Kasse zurückführen.
+
+00:00:43.700 --> 00:00:45.793
+Ich starte den ersten Durchlauf.
+
+00:00:45.793 --> 00:00:49.849
+In der Schlange erscheinen Balken neben den einzelnen Figuren.
+
+00:00:49.849 --> 00:00:56.783
+Wenn eine lange Wartezeit und mehrere wartende Personen zusammenkommen, zeigt das Spiel dort eine Warnung.
+
+00:00:56.783 --> 00:01:00.773
+Die Anzeige soll den Engpass in der Schlange sichtbar machen.
+
+00:01:07.700 --> 00:01:09.614
+Jetzt wähle ich zwei Kassen.
+
+00:01:09.614 --> 00:01:13.580
+Wir starten wieder mit denselben Figuren und Bedienzeiten.
+
+00:01:13.580 --> 00:01:17.272
+Achte darauf, wie sich die Personen diesmal aufteilen.
+
+00:01:17.272 --> 00:01:23.288
+Wenn der Durchlauf endet, kann ich die beiden Summen am unteren Rand direkt vergleichen.
+
+00:01:32.700 --> 00:01:34.420
+Das Ergebnis steht unten.
+
+00:01:34.420 --> 00:01:41.094
+Mit einer Kasse summiert das Modell fünfunddreißig Einheiten Wartezeit, mit zwei Kassen dreizehn.
+
+00:01:41.094 --> 00:01:45.223
+Diese Werte gehören zu den sechs Figuren in diesem Beispiel.
+
+00:01:45.223 --> 00:01:50.934
+Wenn du die Bedienzeiten änderst, wiederhole beide Läufe mit den geänderten Werten.
+
+00:01:56.700 --> 00:02:01.653
+Teste zuerst, ob die Anzeige verrät, an welcher Stelle die Figuren warten.
+
+00:02:01.653 --> 00:02:05.201
+Wiederhole danach den Ablauf mit einer zweiten Kasse.
+
+00:02:05.201 --> 00:02:11.827
+Vergleiche die Summen und kontrolliere, ob die Warnung weiterhin an der richtigen Stelle erscheint.
+
+00:02:11.827 --> 00:02:15.375
+Die schriftliche Anleitung steht in der Beschreibung.

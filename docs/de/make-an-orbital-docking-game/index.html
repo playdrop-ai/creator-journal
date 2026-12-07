@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andocken an rotierender Station: sicherer Anflug oder Abprall? | PlayDrop Creator Journal</title>
+  <meta name="description" content="Der Port bewegt sich, weil sich die Station dreht. Die Relativgeschwindigkeit ist deshalb Schiffsgeschwindigkeit minus Portgeschwindigkeit, nicht minus Stationsmitte.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/make-an-orbital-docking-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/make-an-orbital-docking-game/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Andocken an rotierender Station: sicherer Anflug oder Abprall?</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Der Port bewegt sich, weil sich die Station dreht. Die Relativgeschwindigkeit ist deshalb Schiffsgeschwindigkeit minus Portgeschwindigkeit, nicht minus Stationsmitte.</p>
+<figure class="media"><video controls playsinline preload="none" src="066-make-an-orbital-docking-game.mp4"></video><figcaption>In den zeitgerafften Browseraufnahmen prallt das Schiff beim ersten Versuch ab und dockt beim zweiten sichtbar an.</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Ein Schiff mit Schub und Drehung, eine Station mit 10 Grad pro Sekunde Drehung, ein Port im Abstand von 8 Einheiten zur Mitte und eine Anzeige der Relativgeschwindigkeit. Sicher: unter 2 Einheiten pro Sekunde und innerhalb von 10 Grad.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Richten Sie das Schiff am Port aus.</li><li>Berechnen Sie die Portgeschwindigkeit als Drehrate in Bogenmaß mal Abstand und ziehen Sie sie vektoriell von der Schiffsgeschwindigkeit ab.</li><li>Fliegen Sie einmal langsam und ausgerichtet an, einmal mit 4 Einheiten pro Sekunde ebenfalls ausgerichtet.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>10 Grad pro Sekunde ergeben bei 8 Einheiten rund 1,4 Einheiten pro Sekunde Portbewegung, also schon fast die Grenze. Der langsame Anflug dockt an, der schnelle prallt ab, auch wenn er perfekt ausgerichtet ist. Docken beide, prüfen Sie die Rechnung oder senken die sichere Geschwindigkeit.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Fliegen Sie mit derselben Schiffsgeschwindigkeit einmal mit und einmal gegen die Bewegungsrichtung des Ports an. Die Anzeige sollte die beiden Fälle klar unterscheiden.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/make-an-orbital-docking-game">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/make-an-orbital-docking-game.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

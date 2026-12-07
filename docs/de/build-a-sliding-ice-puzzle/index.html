@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eisrätsel auf 6×6: der Zug ohne Rückweg | PlayDrop Creator Journal</title>
+  <meta name="description" content="Auf Eis ist nicht der kürzeste Weg das Problem, sondern ein Zug, nach dem das Ziel unerreichbar wird. Sie finden ihn, indem Sie von einer Stelle aus alle noch erreichbaren Felder d">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/build-a-sliding-ice-puzzle/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/build-a-sliding-ice-puzzle/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Eisrätsel auf 6×6: der Zug ohne Rückweg</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Auf Eis ist nicht der kürzeste Weg das Problem, sondern ein Zug, nach dem das Ziel unerreichbar wird. Sie finden ihn, indem Sie von einer Stelle aus alle noch erreichbaren Felder durchgehen.</p>
+<figure class="media"><img src="018-build-a-sliding-ice-puzzle.png" loading="lazy" alt="6×6-Eisfeld mit blauer Lösungsroute und einem roten Zug, aus dessen Endposition der Start und das Ziel nicht mehr erreichbar sind."><figcaption>Schematisches Beispiel</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Raster 6×6, Spalten A–F, Zeilen 1–6 von oben. Steine auf B1, D4, A5 und F5. Start A4, Ziel F1. Die Pfeiltasten lassen die Figur gleiten, bis ein Stein oder der Rand sie stoppt.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Gehen Sie die kürzeste Route: Rechts, Hoch, Rechts.</li><li>Prüfen Sie die Zwischenstationen C4, C1 und F1.</li><li>Gehen Sie von C4 aus Runter und dann Links.</li><li>Probieren Sie von dort jede Richtung.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>Die kürzeste Route führt über C4 und C1 nach F1. Runter endet auf C6, Links auf A6, wo der Stein auf A5 den Weg nach oben sperrt. Erreichbar bleiben nur A6 und F6, das Ziel ist verloren. Entkommen Sie doch, prüfen Sie die Steine A5 und F5.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Versetzen Sie den Stein von A5 nach A3. Von A6 gleitet man nun bis A4 hoch, die Falle sollte verschwinden. Prüfen Sie das.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/build-a-sliding-ice-puzzle">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-sliding-ice-puzzle.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

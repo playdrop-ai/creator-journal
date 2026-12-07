@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.700 --> 00:00:02.082
+We work on PlayDrop.
+
+00:00:02.082 --> 00:00:08.853
+In this browser exercise, a railway map, a clock, and a stamped ticket answer different questions.
+
+00:00:08.853 --> 00:00:16.176
+Before we add any clues, we will remove them, one at a time, and check whether the answer is still unique.
+
+00:00:20.700 --> 00:00:24.050
+Build the board with one answer and three near misses.
+
+00:00:24.050 --> 00:00:29.262
+Give the winning station the red route, platform two, and a triangular ticket stamp.
+
+00:00:29.262 --> 00:00:33.606
+Add a second station that matches two properties and disagrees on one.
+
+00:00:33.606 --> 00:00:36.149
+Repeat this for the other two properties.
+
+00:00:36.149 --> 00:00:39.748
+The only card that matches all three should be the answer.
+
+00:00:45.700 --> 00:00:50.152
+I select the red station with platform two and the triangular stamp.
+
+00:00:50.152 --> 00:00:51.592
+The door stays closed.
+
+00:00:51.592 --> 00:00:53.949
+That is deliberate in this exercise.
+
+00:00:53.949 --> 00:01:01.020
+The three badges are a checklist for the designer: to finish, I must show that all three objects contribute.
+
+00:01:05.700 --> 00:01:06.750
+I tap the clock.
+
+00:01:06.750 --> 00:01:09.112
+Only the platform filter is removed.
+
+00:01:09.112 --> 00:01:11.015
+There are now two candidates.
+
+00:01:11.015 --> 00:01:16.461
+The red station on platform three stays lit beside the red station on platform two.
+
+00:01:16.461 --> 00:01:19.610
+The map and ticket cannot settle the difference.
+
+00:01:19.610 --> 00:01:23.547
+That ambiguity is the evidence that the clock is doing work.
+
+00:01:29.700 --> 00:01:31.991
+I select the red platform three card.
+
+00:01:31.991 --> 00:01:36.325
+The exercise restores all the clues and marks the choice with a cross.
+
+00:01:36.325 --> 00:01:43.383
+This separates two things: a card can fit incomplete evidence and still be wrong when all three clues are present.
+
+00:01:48.700 --> 00:01:51.990
+I remove the map and read the available station cards.
+
+00:01:51.990 --> 00:01:54.854
+Restoring the map brings the count back to one.
+
+00:01:54.854 --> 00:01:58.266
+I repeat with the ticket and get another ambiguous pair.
+
+00:01:58.266 --> 00:02:05.273
+When testing your own room, log the remaining candidates after each removal so you can see which clue is redundant.
+
+00:02:12.700 --> 00:02:20.519
+With all three clues restored and all three checks recorded, I choose the red platform two card with the triangular stamp.
+
+00:02:20.519 --> 00:02:21.736
+The door now opens.
+
+00:02:21.736 --> 00:02:28.786
+The exercise makes the design check explicit, so you can take the same method into a room with your own clues.
+
+00:02:32.700 --> 00:02:35.792
+Before you try a fourth clue, make a small table.
+
+00:02:35.792 --> 00:02:42.040
+List the clue you removed, the cards that still match, and what distinguishes them when it returns.
+
+00:02:42.040 --> 00:02:44.060
+Then change the discovery order.
+
+00:02:44.060 --> 00:02:50.434
+If your room depends on luck or prior knowledge, revise the clue that should supply that information.
+
+00:02:50.434 --> 00:02:52.643
+The written steps are linked below.

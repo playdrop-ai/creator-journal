@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPhone Safariの実機でツールバーを開閉してリスタートを確かめる手順案 | PlayDrop Creator Journal</title>
+  <meta name="description" content="リスタートボタンは、ツールバーが広がった状態と縮んだ状態の両方で押せて初めて使えます。パソコンの狭い画面では代わりにならないので、実機で見る項目と合否を先に決めておく手順案です。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-game-in-iphone-safari-real-device-toolbar-check/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-game-in-iphone-safari-real-device-toolbar-check/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>iPhone Safariの実機でツールバーを開閉してリスタートを確かめる手順案</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">リスタートボタンは、ツールバーが広がった状態と縮んだ状態の両方で押せて初めて使えます。パソコンの狭い画面では代わりにならないので、実機で見る項目と合否を先に決めておく手順案です。</p>
+<figure class="media"><video controls playsinline preload="none" src="015-make-a-game-in-iphone-safari.mp4"></video><figcaption>Chromeのスマホ幅でツールバーを模した比較です。iPhone Safariは別途実機で確かめてください。</figcaption></figure>
+<h2>用意するもの</h2>
+<p>タップで積むタワーゲームを使います。左右に動くブロックを1タップで落とし、ずれた部分を切り落とします。リスタートボタンは見えている領域の下端から約24ピクセル上に置き、ゲーム領域の高さは最小の見えている高さ（CSSなら100svh）を基準にします。確認はiPhoneのSafariで行い、ツールバーを縮めるため、テスト用にページを縦に少し長くします。</p>
+<h2>試す手順</h2>
+<ol><li>ツールバーが広がった状態でページを開き、ブロックを5回タップして積み、リスタートが全部見えているか、親指で届くかを記録する。</li><li>ページを上へスクロールしてツールバーを縮め、同じ確認をする。</li><li>どちらの状態でも、ブロックを10回タップして、ページがスクロールしたり拡大したりしないことを確かめる。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>両方の状態でリスタートが全部見え、押すと最初から始まり、タップ中にページが動かなければ合格です。広げた状態で隠れるなら、高さを100vhで決めている可能性があるので、100svh基準にして約24ピクセルから上げます。タップでスクロールするなら、ゲーム領域にtouch-action: noneを指定します。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>横向きでも同じ2状態を確認し、ホームインジケーターに重なるなら、下端の余白にsafe-area-inset-bottomを足して再確認します。結果はiOSのバージョンで変わりうるので、端末名とバージョンも控えます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-game-in-iphone-safari">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-game-in-iphone-safari.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

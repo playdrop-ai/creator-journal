@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testing a bank-shot puzzle: one exact bounce, same start every retry | PlayDrop Creator Journal</title>
+  <meta name="description" content="A trick shot counts only if the ball touches the wall once, and a wall contact lasts several frames. Count contacts, not frames, then make retry change one variable.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/build-a-trick-shot-basketball-puzzle/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/build-a-trick-shot-basketball-puzzle/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Testing a bank-shot puzzle: one exact bounce, same start every retry</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A trick shot counts only if the ball touches the wall once, and a wall contact lasts several frames. Count contacts, not frames, then make retry change one variable.</p>
+<figure class="media"><img src="083-build-a-trick-shot-basketball-puzzle.png" loading="lazy" alt="Illustrated example: Testing a bank-shot puzzle: one exact bounce, same start every retry"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Side-view basketball puzzle: ball at left, solid wall at right, hoop behind a blocker so a direct shot cannot score. Angle control from 20° to 70° at fixed power. Tune power until 35° falls short, 50° scores after one bounce and 60° flies past. Show a bounce counter.</p>
+<h2>Run the test</h2>
+<ol><li>Shoot 35°, 50° and 60° and note each outcome and bounce count.</li><li>After the 60° shot, press retry.</li><li>Check ball position, velocity and selected angle.</li></ol>
+<h2>What a pass looks like</h2>
+<p>35° falls short, 50° scores with exactly one bounce, 60° passes the hoop. Retry puts the ball on its exact start with zero velocity and keeps 60°. If the 50° shot shows 3 bounces, the counter increments per frame; count once per contact and reset when the ball separates from the wall. If the ball passes through the wall, make it solid.</p>
+<h2>Try one change</h2>
+<p>Sweep 20° to 70° in 5° steps. If more than two adjacent angles score, shrink the hoop; if none do, widen it.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/build-a-trick-shot-basketball-puzzle">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-trick-shot-basketball-puzzle.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

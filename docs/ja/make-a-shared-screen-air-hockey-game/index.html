@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二人で遊ぶエアホッケー：二本の指でも各パドルを自陣に収める | PlayDrop Creator Journal</title>
+  <meta name="description" content="1つの画面を2人で触ると、指の取り違えやパドルの越境が起こります。タッチごとに識別子で追い、各パドルを自陣の中に止める設定を確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-shared-screen-air-hockey-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-shared-screen-air-hockey-game/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>二人で遊ぶエアホッケー：二本の指でも各パドルを自陣に収める</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">1つの画面を2人で触ると、指の取り違えやパドルの越境が起こります。タッチごとに識別子で追い、各パドルを自陣の中に止める設定を確かめます。</p>
+<figure class="media"><img src="075-make-a-shared-screen-air-hockey-game.png" loading="lazy" alt="二人用エアホッケー台の領域分けと、パドルが中央線で止まる様子の図解。"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>縦長の台を、中央線で上下の2つのタッチ領域に分けます。パドルは各1つ、パックは1つ、ゴールは各陣に1つです。各パドルは自陣側で、縁が中央線から10ピクセル以上離れた位置に収めます。パックの最高速度に上限を設け、例として毎秒900ピクセルにします。2点タッチができる画面を使います。</p>
+<h2>試す手順</h2>
+<ol><li>上下の領域に同時に指を1本ずつ置いて動かし、各パドルが自分の指だけに追従するか見る。</li><li>指を中央線の向こうへ動かし続け、パドルが縁で止まるか見る。</li><li>パックを最高速度で打ち、パドルをすり抜けないか見る。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>各パドルが自分の指だけを追い、10ピクセルの余白で止まり、パックがすり抜けなければ合格です。1本の指で両方が動くなら、タッチの識別子で別々に追います。越えるなら、動かすたびに範囲内へ収める処理を入れます。すり抜けるなら、上限を下げます。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>最高速度を毎秒1500ピクセルに上げて、1フレームの移動量がパックとパドルの半径の和を超えたときに、すり抜けが起きる境目を探します。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-shared-screen-air-hockey-game">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-shared-screen-air-hockey-game.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

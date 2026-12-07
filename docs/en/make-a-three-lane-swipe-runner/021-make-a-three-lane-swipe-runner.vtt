@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.700 --> 00:00:01.943
+We work on PlayDrop.
+
+00:00:01.943 --> 00:00:04.303
+This is an original three-lane runner.
+
+00:00:04.303 --> 00:00:07.472
+Each row has two lanes with coins and one obstacle.
+
+00:00:07.472 --> 00:00:13.436
+A safe lane on paper is only helpful if you can actually get there before you reach the barrier.
+
+00:00:19.700 --> 00:00:21.873
+First, arrange the obstacle rows.
+
+00:00:21.873 --> 00:00:26.021
+Start the player in the middle so either edge is one move away.
+
+00:00:26.021 --> 00:00:30.630
+On the left of this screen, the bright route line connects safe slots.
+
+00:00:30.630 --> 00:00:33.395
+That sketch verifies adjacency row by row.
+
+00:00:33.395 --> 00:00:38.992
+The run also has a moving player, so next we check how much time a lane change takes.
+
+00:00:45.700 --> 00:00:49.055
+I first swipe left, away from a barrier on the right.
+
+00:00:49.055 --> 00:00:52.029
+That puts me in the left lane for the next row.
+
+00:00:52.029 --> 00:00:58.232
+I wait until that next barrier is almost against the player before I swipe back toward the center.
+
+00:00:58.232 --> 00:01:00.764
+A collision costs one heart on this run.
+
+00:01:00.764 --> 00:01:04.372
+The safe lane existed, and we tried to reach it too late.
+
+00:01:09.700 --> 00:01:12.823
+I reset the stage and repeat the same first swipe.
+
+00:01:12.823 --> 00:01:17.633
+This time I return to the center earlier, in the gap before the left barrier.
+
+00:01:17.633 --> 00:01:20.944
+Compare the hearts at this row with the late attempt.
+
+00:01:20.944 --> 00:01:25.066
+Timing is easier to diagnose when the obstacle layout stays fixed.
+
+00:01:33.700 --> 00:01:38.001
+Now I restart and carry the same idea through the rest of the course.
+
+00:01:38.001 --> 00:01:39.747
+I change one lane at a time.
+
+00:01:39.747 --> 00:01:47.165
+The highlighted route offers a candidate plan, but the actual screen and the heart icons show whether the run survived.
+
+00:01:47.165 --> 00:01:49.534
+Here is the entire sequence of swipes.
+
+00:01:57.700 --> 00:02:04.368
+For your own runner, mark a path through every row, then replay the same layout with an early and a late swipe.
+
+00:02:04.368 --> 00:02:09.834
+If two lane changes are needed, leave enough travel time between rows or move one obstacle.
+
+00:02:09.834 --> 00:02:13.259
+Keep the row layout fixed while testing the input window.
+
+00:02:13.259 --> 00:02:15.121
+Written steps are linked below.

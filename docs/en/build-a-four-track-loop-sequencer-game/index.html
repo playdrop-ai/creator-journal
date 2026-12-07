@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Changing tempo in a 16-step sequencer without skipping a step | PlayDrop Creator Journal</title>
+  <meta name="description" content="A tempo change should alter the length of the next step, not restart the loop. If sound and playhead run on separate timers, they can drift apart.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/build-a-four-track-loop-sequencer-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/build-a-four-track-loop-sequencer-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Changing tempo in a 16-step sequencer without skipping a step</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A tempo change should alter the length of the next step, not restart the loop. If sound and playhead run on separate timers, they can drift apart.</p>
+<figure class="media"><img src="031-build-a-four-track-loop-sequencer-game.png" loading="lazy" alt="sixteen-step sequencer grid with kick, hat and melody steps toggled and the playhead on step nine"><figcaption>Illustrated example</figcaption></figure>
+<h2>What to build</h2>
+<p>Four rows of 16 steps. Kick on 1, 5, 9, 13; hat on 3, 7, 11, 15; first melody row on 1, 4, 9, 12; second melody row empty. Step length is 60 / BPM / 4: 0.1875 s at 80 BPM and 0.125 s at 120 BPM. Log step index and scheduled time for every step.</p>
+<h2>Run the test</h2>
+<ol><li>Play two loops at 80 BPM.</li><li>During step 6 of the third loop, switch to 120 BPM.</li><li>Compare the highlighted step with the step that sounds.</li><li>Press clear.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Indices run 1 to 16 and wrap with none skipped or repeated. Gaps are 0.1875 s before the change and 0.125 s after, with no extra gap at the switch. After clear, the loop is silent and no step stays lit. If a step doubles or vanishes, a second timer started on the tempo change; keep one next-step time and recompute only the length.</p>
+<h2>Try one change</h2>
+<p>Change the tempo exactly at the wrap from step 16 to step 1, where a restart bug is easiest to hide.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/build-a-four-track-loop-sequencer-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/build-a-four-track-loop-sequencer-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

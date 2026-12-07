@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ein Leuchtturm, drei Nebelspuren: Ansturm oder zeitversetzt? | PlayDrop Creator Journal</title>
+  <meta name="description" content="Für einen fairen Vergleich bleibt die Zahl der Nebelflecken gleich, nur Zeitpunkt und Spur ändern sich. So zeigt der Lebensbalken, was die Verteilung allein bewirkt.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/three-lane-defense-timing-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/three-lane-defense-timing-game/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Ein Leuchtturm, drei Nebelspuren: Ansturm oder zeitversetzt?</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Für einen fairen Vergleich bleibt die Zahl der Nebelflecken gleich, nur Zeitpunkt und Spur ändern sich. So zeigt der Lebensbalken, was die Verteilung allein bewirkt.</p>
+<figure class="media"><img src="071-three-lane-defense-timing-game.png" loading="lazy" alt="Vergleich eines geballten Nebelansturms auf einer Spur mit zeitversetzten Ankünften auf drei Spuren vor einem Leuchtturm"><figcaption>Schematisches Beispiel</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Drei Spuren, Nebel mit 60 Pixeln pro Sekunde, je Spur ein Strahl-Button, der seine Spur 2 Sekunden freiräumt, 2 Sekunden Abklingzeit pro Strahl und ein Lebensbalken des Leuchtturms.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Prüfen Sie, dass ein Strahl nur seine eigene Spur beeinflusst. Reagieren alle, kontrollieren Sie die Spur-IDs.</li><li>Lauf A: zehn Nebelflecken gleichzeitig auf Spur 1. Lauf B: dieselben zehn im Abstand von einer Sekunde reihum auf drei Spuren.</li><li>Drücken Sie die Strahlen in beiden Läufen nach demselben Skript.</li><li>Zeigen Sie nach jeder Welle den Lebensverlust je Spur. Nebel zählt, wenn er den Turm erreicht.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>In Lauf A trägt eine Spur den ganzen Schaden, in Lauf B verteilt er sich, und die Endwerte der Lebensbalken unterscheiden sich. Sind sie gleich, fehlt die Abklingzeit, oder der Strahl wirkt auf alle Spuren.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Verlängern Sie den Strahl bei sonst gleichem Skript auf 3 Sekunden und prüfen Sie, ob der Ansturm noch bedrohlich bleibt. Das zeigt, ab wann ein neues Signal nötig wird.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/three-lane-defense-timing-game">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/three-lane-defense-timing-game.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

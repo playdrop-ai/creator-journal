@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asynchrones Wortduell: Was passiert beim doppelten Abschicken? | PlayDrop Creator Journal</title>
+  <meta name="description" content="Ein Duell läuft über mehrere Sitzungen, also kann derselbe Zug nach dem Wiederöffnen zweimal ankommen. Der zweite Versuch ändert den Spielstand nicht; zusätzlich kann eine kurze, n">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/de/make-an-asynchronous-word-duel/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Zum Artikel</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/de/make-an-asynchronous-word-duel/README.md">Auf GitHub lesen</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Asynchrones Wortduell: Was passiert beim doppelten Abschicken?</h1>
+<p class="meta">Vom PlayDrop-Team</p>
+<p class="lede">Ein Duell läuft über mehrere Sitzungen, also kann derselbe Zug nach dem Wiederöffnen zweimal ankommen. Der zweite Versuch ändert den Spielstand nicht; zusätzlich kann eine kurze, neutrale Notiz „Zug bereits gespielt“ erscheinen.</p>
+<figure class="media"><video controls playsinline preload="none" src="092-make-an-asynchronous-word-duel.mp4"></video><figcaption>Aufnahme aus dem Browser</figcaption></figure>
+<h2>Versuchsaufbau</h2>
+<p>Ein gesuchtes Fünf-Buchstaben-Wort, ein Hinweis, eine Antwortbox, ein Zugstatus und eine Punkteanzeige. Person 1 sendet Wort und Hinweis, Person 2 antwortet nach erneutem Öffnen.</p>
+<h2>Schritte für den Test</h2>
+<ol><li>Person 1 gibt Wort und Hinweis ein und drückt „Senden“. Der Status lautet „Wartet“, das Wort bleibt verborgen.</li><li>Laden Sie die Seite neu und raten Sie als Person 2. Der Zug wird gewertet, der Status lautet „Abgeschlossen“.</li><li>Senden Sie dieselbe Antwort zweimal: per Doppelklick und noch einmal nach erneutem Laden.</li></ol>
+<h2>Woran der Erfolg erkennbar ist</h2>
+<p>Der Punktestand steigt genau einmal. Verdoppelt er sich, prüfen Sie den Status vor der Wertung und setzen ihn, bevor Punkte vergeben werden. Startet der Zug beim Laden neu, laden Sie die gespeicherten Daten.</p>
+<h2>Eine Änderung ausprobieren</h2>
+<p>Öffnen Sie denselben gespeicherten Zug in zwei Tabs und senden Sie in beiden. Der zweite Tab arbeitet mit veraltetem Status. Prüfen Sie, dass auch hier nur einmal gewertet wird.</p>
+<nav class="source"><a href="https://www.playdrop.ai/de/create/learn/make-an-asynchronous-word-duel">Passende PlayDrop-Anleitung</a> · <a href="https://www.playdrop.ai/create/exercises/make-an-asynchronous-word-duel.html#lang=de">Spielbares Beispiel öffnen</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>動く橋の手前に復帰地点を置き、左右どちらから落ちても公平に再開する | PlayDrop Creator Journal</title>
+  <meta name="description" content="復帰地点が同じでも、復帰した瞬間の橋の位置が違えば、待ち時間に差が出て不公平です。左右どちらから落ちても、橋の動きを決まった位置から再開させる設計を確かめます。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/design-a-checkpoint-obstacle-course/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/design-a-checkpoint-obstacle-course/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>動く橋の手前に復帰地点を置き、左右どちらから落ちても公平に再開する</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">復帰地点が同じでも、復帰した瞬間の橋の位置が違えば、待ち時間に差が出て不公平です。左右どちらから落ちても、橋の動きを決まった位置から再開させる設計を確かめます。</p>
+<figure class="media"><img src="054-design-a-checkpoint-obstacle-course.png" loading="lazy" alt="考え方を示す図: 動く橋の手前に復帰地点を置き、左右どちらから落ちても公平に再開する"><figcaption>考え方を示す図</figcaption></figure>
+<h2>用意するもの</h2>
+<p>スタート足場、2秒ごとに左右へ往復する動く橋、ゴール足場を一直線に並べます。橋の手前の足場にチェックポイントの旗を1つ置き、橋の左右の下に落下ゾーンを置きます。復帰時は旗に立たせ、向きを橋へ固定し、橋の動きを「手前の足場に最も近い位置」から再開します。</p>
+<h2>試す手順</h2>
+<ol><li>橋の左側から3回、右側から3回、意図的に落ちる。</li><li>各復帰で、復帰位置、向き、復帰から最初に橋へ乗れるまでの時間（ゲーム内タイマー）を記録する。</li><li>復帰直後に、体が橋や足場に重ならないか見る。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>6回とも復帰位置、向き、橋へ乗れるまでの時間が同じで、復帰直後にぶつからなければ合格です。時間が違うなら、橋の位相をリセットしていません。橋に当たるなら、旗を足場の奥へ移し、地面の上に復帰させます。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>橋の周期を2秒から1.5秒に短縮して、復帰後に有利になる位相がないかを確認します。周期を変えたときは、再開位置の決め方も見直します。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/design-a-checkpoint-obstacle-course">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/design-a-checkpoint-obstacle-course.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

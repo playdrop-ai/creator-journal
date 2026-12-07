@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Picture matching: what should a wrong pair reset? | PlayDrop Creator Journal</title>
+  <meta name="description" content="A mistake should cost the player only the two cards involved. Check that earlier matches stay locked.">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/en/turn-vocabulary-cards-into-a-matching-game/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/en/turn-vocabulary-cards-into-a-matching-game/README.md">View on GitHub</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>Picture matching: what should a wrong pair reset?</h1>
+<p class="meta">By the PlayDrop team</p>
+<p class="lede">A mistake should cost the player only the two cards involved. Check that earlier matches stay locked.</p>
+<figure class="media"><video controls playsinline preload="none" src="099-turn-vocabulary-cards-into-a-matching-game.mp4"><track kind="captions" srclang="en" label="English captions" src="099-turn-vocabulary-cards-into-a-matching-game.vtt" default></video><figcaption>The recorded example pairs pictures with symbols. Apply the same check to vocabulary cards in the written exercise.</figcaption></figure>
+<h2>What to build</h2>
+<p>Six word cards (boat, key, moon, shell, cup, tree) and six original drawings. The player taps a word, then a picture. Correct pairs lock. A wrong pair shakes and deselects after 1 second and adds one to a mistake counter.</p>
+<h2>Run the test</h2>
+<ol><li>Match boat to its drawing.</li><li>Tap moon, then the cup drawing.</li><li>Tap the locked boat card.</li><li>Wait one second and match moon correctly.</li></ol>
+<h2>What a pass looks like</h2>
+<p>Boat stays locked throughout. Moon and the cup drawing shake and deselect after 1 second, and mistakes show 1. Tapping the locked boat card does nothing and is not a mistake. If the whole board resets, limit the reset to the two chosen cards. If a card stays selected, check the deselect timer.</p>
+<h2>Try one change</h2>
+<p>Tap moon, then a wrong picture, then another picture during the shake. Decide whether that input is ignored or queued, and apply the same rule to every card.</p>
+<nav class="source"><a href="https://www.playdrop.ai/create/learn/turn-vocabulary-cards-into-a-matching-game">Related PlayDrop tutorial</a> · <a href="https://www.playdrop.ai/create/exercises/turn-vocabulary-cards-into-a-matching-game.html#lang=en">Open the playable example</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>

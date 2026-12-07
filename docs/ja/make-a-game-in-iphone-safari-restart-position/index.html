@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>狭いブラウザ幅で「もう一度」ボタンの配置を考える：レイアウトの確認モデル | PlayDrop Creator Journal</title>
+  <meta name="description" content="パソコンのブラウザを狭くすると、リスタートボタンの位置計算が正しいかを下見できます。ただしこれはレイアウトのモデルで、iPhoneのSafariのツールバーの挙動そのものではありません。">
+  <link rel="canonical" href="https://playdrop-ai.github.io/creator-journal/ja/make-a-game-in-iphone-safari-restart-position/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">記事へ移動</a>
+  <header class="mast"><div class="frame">
+    <a class="name" href="../../index.html">PlayDrop Creator Journal</a>
+    <nav><a href="https://github.com/playdrop-ai/creator-journal/blob/main/docs/ja/make-a-game-in-iphone-safari-restart-position/README.md">GitHubで読む</a></nav>
+  </div></header>
+<main class="frame story" id="main"><article>
+<h1>狭いブラウザ幅で「もう一度」ボタンの配置を考える：レイアウトの確認モデル</h1>
+<p class="meta">PlayDropチーム</p>
+<p class="lede">パソコンのブラウザを狭くすると、リスタートボタンの位置計算が正しいかを下見できます。ただしこれはレイアウトのモデルで、iPhoneのSafariのツールバーの挙動そのものではありません。</p>
+<figure class="media"><video controls playsinline preload="none" src="023-make-a-game-in-iphone-safari.mp4"><track kind="captions" srclang="ja" label="日本語字幕" src="023-make-a-game-in-iphone-safari.vtt" default></video><figcaption>Chromeをスマホ幅にして表示領域を模した例です。Safariでの確認は別途iPhoneで行ってください。</figcaption></figure>
+<h2>用意するもの</h2>
+<p>タップで積むタワーゲームの画面を、ブラウザの開発者ツールで幅390ピクセルにして表示します。見えている高さの差を模すため、高さ664ピクセルと750ピクセルの2つのサイズを用意します。この値は確認用の仮定です。リスタートボタンは画面下端から24ピクセル上に、下基準で固定します。</p>
+<h2>試す手順</h2>
+<ol><li>高さ750ピクセルで、ボタンの下端が画面下端から24ピクセル上にあることを、ルーラーで確かめる。</li><li>高さ664ピクセルに切り替え、同じ数値を確かめる。</li><li>どちらのサイズでも、ブロックを10回タップして積み、ボタンが積んだタワーに重ならないか見る。</li></ol>
+<h2>うまくいったか確かめる</h2>
+<p>両方のサイズで24ピクセルが保たれ、タワーと重ならなければ合格です。小さいサイズでボタンが見切れるなら、top指定や固定の高さで配置している可能性があるので、bottom基準に直します。このモデルが合格でも、Safariのツールバーの開閉は実機で別に確認が必要です。</p>
+<h2>設定を一つだけ変えてみる</h2>
+<p>幅を360ピクセルや320ピクセルに狭め、タワーが高くなったときにボタンと重なる点を探します。重なるなら、タワーの表示領域を縮める案と、ボタンを小さくする案を比べます。</p>
+<nav class="source"><a href="https://www.playdrop.ai/ja/create/learn/make-a-game-in-iphone-safari">関連するPlayDropチュートリアル</a> · <a href="https://www.playdrop.ai/create/exercises/make-a-game-in-iphone-safari.html#lang=ja">遊べる作例を開く</a></nav>
+</article></main>
+<footer class="foot"><div class="frame"><a href="../../index.html">PlayDrop Creator Journal</a></div></footer>
+</body></html>
